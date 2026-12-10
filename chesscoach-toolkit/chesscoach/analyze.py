@@ -23,9 +23,6 @@ from .engine import open_engine
 
 MATE = 10000
 
-_engine: chess.engine.SimpleEngine | None = None
-
-
 def score_to_cp(score: chess.engine.PovScore) -> int:
     """Bewertung aus Sicht von Weiß als Centipawns; Matt in n -> ±(10000 - n)."""
     w = score.white()
@@ -35,13 +32,7 @@ def score_to_cp(score: chess.engine.PovScore) -> int:
     return int(w.score())
 
 
-def _init_worker() -> None:
-    global _engine
-    _engine = open_engine()
-
-
-def analyse_game(game_json: dict, nodes: int) -> dict:
-    assert _engine is not None
+def analyse_game(engine: chess.engine.SimpleEngine, game_json: dict, nodes: int) -> dict:
     pgn = chess.pgn.read_game(io.StringIO(game_json["pgn"]))
     board = pgn.board()
     plies = []
@@ -49,7 +40,7 @@ def analyse_game(game_json: dict, nodes: int) -> dict:
     while node.variations:
         nxt = node.variation(0)
         move = nxt.move
-        info = _engine.analyse(board, chess.engine.Limit(nodes=nodes))
+        info = engine.analyse(board, chess.engine.Limit(nodes=nodes))
         pv = info.get("pv", [])
         pv_san, b2 = [], board.copy()
         for mv in pv[:6]:
@@ -75,12 +66,15 @@ def analyse_game(game_json: dict, nodes: int) -> dict:
     elif board.is_game_over():
         final = 0
     else:
-        final = score_to_cp(_engine.analyse(board, chess.engine.Limit(nodes=nodes))["score"])
+        final = score_to_cp(engine.analyse(board, chess.engine.Limit(nodes=nodes))["score"])
     return {"uuid": game_json["uuid"], "plies": plies, "final_eval": final, "final_fen": board.fen()}
 
 
 def _job(game_json: dict, nodes: int, out_dir: str) -> str:
-    res = analyse_game(game_json, nodes)
+    # Engine je Partie öffnen und schließen: eine offen gelassene Engine hält den Worker-Prozess am Leben,
+    # und der Pool wartet beim Beenden dann endlos.
+    with open_engine() as engine:
+        res = analyse_game(engine, game_json, nodes)
     Path(out_dir, f"{game_json['uuid']}.json").write_text(json.dumps(res))
     return game_json["uuid"]
 
@@ -98,7 +92,7 @@ def main() -> None:
     todo = [g for g in games
             if g.get("time_class") != "daily" and not Path(args.out, f"{g['uuid']}.json").exists()]
     print(f"{len(todo)} Partien zu analysieren", flush=True)
-    with ProcessPoolExecutor(args.workers, initializer=_init_worker) as pool:
+    with ProcessPoolExecutor(args.workers) as pool:
         futs = [pool.submit(_job, g, args.nodes, args.out) for g in todo]
         for i, f in enumerate(as_completed(futs), 1):
             f.result()
