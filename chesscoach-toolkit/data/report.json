@@ -1,7 +1,268 @@
 {
  "user": "fr13ndzz",
- "generated": "2026-12-09T17:32+00:00",
+ "generated": "2026-12-10T14:41+00:00",
  "games": [
+  {
+   "url": "https://www.chess.com/game/live/189224982294",
+   "date": "2026-12-10",
+   "end_time": 1796905046,
+   "time_class": "rapid",
+   "color": "black",
+   "result": "loss",
+   "termination": "checkmated",
+   "opp_result": "win",
+   "rating": 1790,
+   "opp_rating": 1794,
+   "opponent": "DmitryDragin",
+   "opening": "Caro Kann Defense",
+   "first_moves": [
+    "e4",
+    "c6"
+   ],
+   "n_moves": 55,
+   "accuracy": 94.2,
+   "blunders": 1,
+   "mistakes": 0,
+   "max_wp": 83.9,
+   "min_wp": 0.4,
+   "endgame_reached": true,
+   "endgame_entry_wp": 12.2,
+   "eval_after_opening": 24,
+   "clock_left": 277.1,
+   "base_time": 600
+  },
+  {
+   "url": "https://www.chess.com/game/live/189223748272",
+   "date": "2026-12-10",
+   "end_time": 1796903605,
+   "time_class": "rapid",
+   "color": "white",
+   "result": "win",
+   "termination": "win",
+   "opp_result": "resigned",
+   "rating": 1798,
+   "opp_rating": 1767,
+   "opponent": "bigboycyrus123",
+   "opening": "Scandinavian Defense",
+   "first_moves": [
+    "e4",
+    "d5"
+   ],
+   "n_moves": 27,
+   "accuracy": 94.1,
+   "blunders": 0,
+   "mistakes": 0,
+   "max_wp": 99.6,
+   "min_wp": 46.6,
+   "endgame_reached": true,
+   "endgame_entry_wp": 96.5,
+   "eval_after_opening": -32,
+   "clock_left": 493.6,
+   "base_time": 600
+  },
+  {
+   "url": "https://www.chess.com/game/live/189222424820",
+   "date": "2026-12-10",
+   "end_time": 1796903225,
+   "time_class": "rapid",
+   "color": "white",
+   "result": "loss",
+   "termination": "checkmated",
+   "opp_result": "win",
+   "rating": 1790,
+   "opp_rating": 1816,
+   "opponent": "Ennovie-Love",
+   "opening": "Pirc Defense",
+   "first_moves": [
+    "e4",
+    "d6"
+   ],
+   "n_moves": 41,
+   "accuracy": 84.5,
+   "blunders": 0,
+   "mistakes": 3,
+   "max_wp": 71.2,
+   "min_wp": 0.4,
+   "endgame_reached": true,
+   "endgame_entry_wp": 2.9,
+   "eval_after_opening": 44,
+   "clock_left": 46.7,
+   "base_time": 600
+  },
+  {
+   "url": "https://www.chess.com/game/live/189213175232",
+   "date": "2026-12-10",
+   "end_time": 1796893906,
+   "time_class": "rapid",
+   "color": "black",
+   "result": "win",
+   "termination": "win",
+   "opp_result": "resigned",
+   "rating": 1798,
+   "opp_rating": 1786,
+   "opponent": "metalostrugar974",
+   "opening": "Caro Kann Defense",
+   "first_moves": [
+    "e4",
+    "c6"
+   ],
+   "n_moves": 31,
+   "accuracy": 92.9,
+   "blunders": 0,
+   "mistakes": 0,
+   "max_wp": 94.5,
+   "min_wp": 46.6,
+   "endgame_reached": true,
+   "endgame_entry_wp": 75.4,
+   "eval_after_opening": -22,
+   "clock_left": 405.8,
+   "base_time": 600
+  },
+  {
+   "url": "https://www.chess.com/game/live/189163730032",
+   "date": "2026-12-09",
+   "end_time": 1796840816,
+   "time_class": "rapid",
+   "color": "black",
+   "result": "win",
+   "termination": "win",
+   "opp_result": "resigned",
+   "rating": 1790,
+   "opp_rating": 1773,
+   "opponent": "Hjs1381512682",
+   "opening": "Caro Kann Defense",
+   "first_moves": [
+    "e4",
+    "c6"
+   ],
+   "n_moves": 59,
+   "accuracy": 89.4,
+   "blunders": 3,
+   "mistakes": 0,
+   "max_wp": 99.6,
+   "min_wp": 9.0,
+   "endgame_reached": true,
+   "endgame_entry_wp": 48.3,
+   "eval_after_opening": -17,
+   "clock_left": 244.9,
+   "base_time": 600
+  },
+  {
+   "url": "https://www.chess.com/game/live/189162407760",
+   "date": "2026-12-09",
+   "end_time": 1796839555,
+   "time_class": "rapid",
+   "color": "white",
+   "result": "loss",
+   "termination": "resigned",
+   "opp_result": "win",
+   "rating": 1782,
+   "opp_rating": 1812,
+   "opponent": "cmkylp",
+   "opening": "Ruy Lopez Opening",
+   "first_moves": [
+    "e4",
+    "e5"
+   ],
+   "n_moves": 55,
+   "accuracy": 91.7,
+   "blunders": 1,
+   "mistakes": 0,
+   "max_wp": 92.0,
+   "min_wp": 0.4,
+   "endgame_reached": true,
+   "endgame_entry_wp": 7.8,
+   "eval_after_opening": 14,
+   "clock_left": 438.0,
+   "base_time": 600
+  },
+  {
+   "url": "https://www.chess.com/game/live/189161623136",
+   "date": "2026-12-09",
+   "end_time": 1796839044,
+   "time_class": "rapid",
+   "color": "black",
+   "result": "loss",
+   "termination": "resigned",
+   "opp_result": "win",
+   "rating": 1790,
+   "opp_rating": 1807,
+   "opponent": "aidil83",
+   "opening": "Caro Kann Defense",
+   "first_moves": [
+    "e4",
+    "c6"
+   ],
+   "n_moves": 37,
+   "accuracy": 94.0,
+   "blunders": 0,
+   "mistakes": 0,
+   "max_wp": 53.9,
+   "min_wp": 0.4,
+   "endgame_reached": true,
+   "endgame_entry_wp": 48.2,
+   "eval_after_opening": 27,
+   "clock_left": 462.6,
+   "base_time": 600
+  },
+  {
+   "url": "https://www.chess.com/game/live/189160738424",
+   "date": "2026-12-09",
+   "end_time": 1796838664,
+   "time_class": "rapid",
+   "color": "white",
+   "result": "loss",
+   "termination": "resigned",
+   "opp_result": "win",
+   "rating": 1798,
+   "opp_rating": 1827,
+   "opponent": "JaMs1686",
+   "opening": "French Defense",
+   "first_moves": [
+    "e4",
+    "e6"
+   ],
+   "n_moves": 46,
+   "accuracy": 88.6,
+   "blunders": 1,
+   "mistakes": 1,
+   "max_wp": 89.1,
+   "min_wp": 4.4,
+   "endgame_reached": true,
+   "endgame_entry_wp": 6.3,
+   "eval_after_opening": 228,
+   "clock_left": 311.8,
+   "base_time": 600
+  },
+  {
+   "url": "https://www.chess.com/game/live/189159950128",
+   "date": "2026-12-09",
+   "end_time": 1796838015,
+   "time_class": "rapid",
+   "color": "white",
+   "result": "loss",
+   "termination": "checkmated",
+   "opp_result": "win",
+   "rating": 1806,
+   "opp_rating": 1816,
+   "opponent": "Ahmed-Kamal-Yousif",
+   "opening": "Ruy Lopez Opening",
+   "first_moves": [
+    "e4",
+    "e5"
+   ],
+   "n_moves": 37,
+   "accuracy": 88.3,
+   "blunders": 1,
+   "mistakes": 2,
+   "max_wp": 90.3,
+   "min_wp": 0.4,
+   "endgame_reached": true,
+   "endgame_entry_wp": 86.0,
+   "eval_after_opening": 395,
+   "clock_left": 340.6,
+   "base_time": 600
+  },
   {
    "url": "https://www.chess.com/game/live/189145749690",
    "date": "2026-12-09",
@@ -4061,267 +4322,6 @@
    "eval_after_opening": 56,
    "clock_left": 441.5,
    "base_time": 600
-  },
-  {
-   "url": "https://www.chess.com/game/live/186114260926",
-   "date": "2026-10-28",
-   "end_time": 1793213668,
-   "time_class": "rapid",
-   "color": "black",
-   "result": "loss",
-   "termination": "checkmated",
-   "opp_result": "win",
-   "rating": 1685,
-   "opp_rating": 1714,
-   "opponent": "GjergjiKristo",
-   "opening": "Caro Kann Defense",
-   "first_moves": [
-    "e4",
-    "c6"
-   ],
-   "n_moves": 66,
-   "accuracy": 93.8,
-   "blunders": 1,
-   "mistakes": 0,
-   "max_wp": 59.8,
-   "min_wp": 0.4,
-   "endgame_reached": true,
-   "endgame_entry_wp": 53.7,
-   "eval_after_opening": -6,
-   "clock_left": 287.7,
-   "base_time": 600
-  },
-  {
-   "url": "https://www.chess.com/game/live/186113530674",
-   "date": "2026-10-28",
-   "end_time": 1793212961,
-   "time_class": "rapid",
-   "color": "white",
-   "result": "loss",
-   "termination": "checkmated",
-   "opp_result": "win",
-   "rating": 1693,
-   "opp_rating": 1704,
-   "opponent": "Marksman87",
-   "opening": "Alapin Sicilian Defense...5.d4 cxd4",
-   "first_moves": [
-    "e4",
-    "c5"
-   ],
-   "n_moves": 41,
-   "accuracy": 91.3,
-   "blunders": 1,
-   "mistakes": 1,
-   "max_wp": 83.4,
-   "min_wp": 0.4,
-   "endgame_reached": true,
-   "endgame_entry_wp": 4.3,
-   "eval_after_opening": 87,
-   "clock_left": 307.6,
-   "base_time": 600
-  },
-  {
-   "url": "https://www.chess.com/game/live/186112581464",
-   "date": "2026-10-28",
-   "end_time": 1793212092,
-   "time_class": "rapid",
-   "color": "black",
-   "result": "loss",
-   "termination": "checkmated",
-   "opp_result": "win",
-   "rating": 1701,
-   "opp_rating": 1722,
-   "opponent": "magend",
-   "opening": "Caro Kann Defense",
-   "first_moves": [
-    "e4",
-    "c6"
-   ],
-   "n_moves": 46,
-   "accuracy": 86.2,
-   "blunders": 3,
-   "mistakes": 1,
-   "max_wp": 93.3,
-   "min_wp": 0.4,
-   "endgame_reached": true,
-   "endgame_entry_wp": 4.7,
-   "eval_after_opening": 1,
-   "clock_left": 126.2,
-   "base_time": 600
-  },
-  {
-   "url": "https://www.chess.com/game/live/186112174632",
-   "date": "2026-10-28",
-   "end_time": 1793211125,
-   "time_class": "rapid",
-   "color": "black",
-   "result": "loss",
-   "termination": "resigned",
-   "opp_result": "win",
-   "rating": 1709,
-   "opp_rating": 1713,
-   "opponent": "mobin1966",
-   "opening": "Caro Kann Defense",
-   "first_moves": [
-    "e4",
-    "c6"
-   ],
-   "n_moves": 28,
-   "accuracy": 90.7,
-   "blunders": 2,
-   "mistakes": 0,
-   "max_wp": 86.5,
-   "min_wp": 3.9,
-   "endgame_reached": true,
-   "endgame_entry_wp": 5.3,
-   "eval_after_opening": 16,
-   "clock_left": 505.0,
-   "base_time": 600
-  },
-  {
-   "url": "https://www.chess.com/game/live/186111340326",
-   "date": "2026-10-28",
-   "end_time": 1793210291,
-   "time_class": "rapid",
-   "color": "white",
-   "result": "loss",
-   "termination": "resigned",
-   "opp_result": "win",
-   "rating": 1717,
-   "opp_rating": 1753,
-   "opponent": "DonOres",
-   "opening": "Scandinavian Defense",
-   "first_moves": [
-    "e4",
-    "d5"
-   ],
-   "n_moves": 36,
-   "accuracy": 85.8,
-   "blunders": 2,
-   "mistakes": 1,
-   "max_wp": 69.1,
-   "min_wp": 3.8,
-   "endgame_reached": true,
-   "endgame_entry_wp": 49.4,
-   "eval_after_opening": 167,
-   "clock_left": 335.1,
-   "base_time": 600
-  },
-  {
-   "url": "https://www.chess.com/game/live/186110983600",
-   "date": "2026-10-28",
-   "end_time": 1793209686,
-   "time_class": "rapid",
-   "color": "white",
-   "result": "win",
-   "termination": "win",
-   "opp_result": "resigned",
-   "rating": 1724,
-   "opp_rating": 1693,
-   "opponent": "nypj2006",
-   "opening": "Kings Pawn Opening",
-   "first_moves": [
-    "e4",
-    "e5"
-   ],
-   "n_moves": 22,
-   "accuracy": 89.3,
-   "blunders": 1,
-   "mistakes": 1,
-   "max_wp": 93.5,
-   "min_wp": 5.5,
-   "endgame_reached": false,
-   "endgame_entry_wp": null,
-   "eval_after_opening": -68,
-   "clock_left": 500.9,
-   "base_time": 600
-  },
-  {
-   "url": "https://www.chess.com/game/live/186110548542",
-   "date": "2026-10-28",
-   "end_time": 1793209431,
-   "time_class": "rapid",
-   "color": "black",
-   "result": "loss",
-   "termination": "resigned",
-   "opp_result": "win",
-   "rating": 1716,
-   "opp_rating": 1730,
-   "opponent": "aa136552",
-   "opening": "Van t Kruijs Opening",
-   "first_moves": [
-    "e3",
-    "c6"
-   ],
-   "n_moves": 38,
-   "accuracy": 88.8,
-   "blunders": 1,
-   "mistakes": 1,
-   "max_wp": 62.6,
-   "min_wp": 1.1,
-   "endgame_reached": true,
-   "endgame_entry_wp": 6.3,
-   "eval_after_opening": 10,
-   "clock_left": 324.2,
-   "base_time": 600
-  },
-  {
-   "url": "https://www.chess.com/game/live/186110014084",
-   "date": "2026-10-28",
-   "end_time": 1793208915,
-   "time_class": "rapid",
-   "color": "black",
-   "result": "win",
-   "termination": "win",
-   "opp_result": "resigned",
-   "rating": 1724,
-   "opp_rating": 1697,
-   "opponent": "MacMacdo",
-   "opening": "Caro Kann Defense",
-   "first_moves": [
-    "e4",
-    "c6"
-   ],
-   "n_moves": 31,
-   "accuracy": 97.0,
-   "blunders": 0,
-   "mistakes": 0,
-   "max_wp": 99.6,
-   "min_wp": 44.7,
-   "endgame_reached": true,
-   "endgame_entry_wp": 96.4,
-   "eval_after_opening": 670,
-   "clock_left": 447.1,
-   "base_time": 600
-  },
-  {
-   "url": "https://www.chess.com/game/live/186108902896",
-   "date": "2026-10-28",
-   "end_time": 1793208333,
-   "time_class": "rapid",
-   "color": "white",
-   "result": "win",
-   "termination": "win",
-   "opp_result": "timeout",
-   "rating": 1716,
-   "opp_rating": 1705,
-   "opponent": "Jodirt_32",
-   "opening": "Modern Defense",
-   "first_moves": [
-    "e4",
-    "g6"
-   ],
-   "n_moves": 59,
-   "accuracy": 88.1,
-   "blunders": 1,
-   "mistakes": 4,
-   "max_wp": 90.5,
-   "min_wp": 11.1,
-   "endgame_reached": true,
-   "endgame_entry_wp": 13.6,
-   "eval_after_opening": 110,
-   "clock_left": 168.0,
-   "base_time": 600
   }
  ],
  "summary": {
@@ -4355,23 +4355,23 @@
     "d": 6,
     "l": 43,
     "score": 55.8,
-    "accuracy": 89.3
+    "accuracy": 89.4
    }
   },
   "by_color": {
    "white": {
-    "n": 74,
-    "w": 39,
+    "n": 75,
+    "w": 38,
     "d": 5,
-    "l": 30,
-    "score": 56.1
+    "l": 32,
+    "score": 54.0
    },
    "black": {
-    "n": 75,
-    "w": 40,
+    "n": 74,
+    "w": 41,
     "d": 3,
-    "l": 32,
-    "score": 55.3
+    "l": 30,
+    "score": 57.4
    }
   },
   "by_phase": {
@@ -4379,28 +4379,28 @@
     "moves": 1768,
     "blunders": 30,
     "mistakes": 22,
-    "inaccuracies": 61,
+    "inaccuracies": 63,
     "accuracy": 90.9,
     "blunders_per_100": 1.7,
     "errors_per_100": 2.94
    },
    "middlegame": {
     "moves": 1657,
-    "blunders": 85,
-    "mistakes": 45,
-    "inaccuracies": 109,
-    "accuracy": 85.4,
-    "blunders_per_100": 5.13,
-    "errors_per_100": 7.85
+    "blunders": 80,
+    "mistakes": 46,
+    "inaccuracies": 114,
+    "accuracy": 85.3,
+    "blunders_per_100": 4.83,
+    "errors_per_100": 7.6
    },
    "endgame": {
-    "moves": 1980,
+    "moves": 2001,
     "blunders": 49,
-    "mistakes": 31,
-    "inaccuracies": 51,
-    "accuracy": 91.9,
-    "blunders_per_100": 2.47,
-    "errors_per_100": 4.04
+    "mistakes": 27,
+    "inaccuracies": 50,
+    "accuracy": 92.1,
+    "blunders_per_100": 2.45,
+    "errors_per_100": 3.8
    }
   },
   "errors_by_move": [
@@ -4421,7 +4421,7 @@
     "to": 10,
     "moves": 734,
     "blunders_per_100": 3.0,
-    "mistakes_per_100": 1.5,
+    "mistakes_per_100": 1.36,
     "phase_mix": {
      "opening": 734,
      "middlegame": 0,
@@ -4432,137 +4432,137 @@
     "from": 11,
     "to": 15,
     "moves": 724,
-    "blunders_per_100": 3.04,
+    "blunders_per_100": 2.9,
     "mistakes_per_100": 2.07,
     "phase_mix": {
      "opening": 291,
-     "middlegame": 430,
-     "endgame": 3
+     "middlegame": 429,
+     "endgame": 4
     }
    },
    {
     "from": 16,
     "to": 20,
     "moves": 685,
-    "blunders_per_100": 4.53,
+    "blunders_per_100": 4.09,
     "mistakes_per_100": 3.65,
     "phase_mix": {
      "opening": 0,
-     "middlegame": 639,
-     "endgame": 46
+     "middlegame": 635,
+     "endgame": 50
     }
    },
    {
     "from": 21,
     "to": 25,
-    "moves": 591,
-    "blunders_per_100": 5.08,
-    "mistakes_per_100": 2.2,
+    "moves": 594,
+    "blunders_per_100": 4.88,
+    "mistakes_per_100": 2.19,
     "phase_mix": {
      "opening": 0,
-     "middlegame": 368,
-     "endgame": 223
+     "middlegame": 372,
+     "endgame": 222
     }
    },
    {
     "from": 26,
     "to": 30,
-    "moves": 505,
-    "blunders_per_100": 4.55,
-    "mistakes_per_100": 2.18,
+    "moves": 509,
+    "blunders_per_100": 4.72,
+    "mistakes_per_100": 2.36,
     "phase_mix": {
      "opening": 0,
-     "middlegame": 146,
+     "middlegame": 150,
      "endgame": 359
     }
    },
    {
     "from": 31,
     "to": 35,
-    "moves": 411,
-    "blunders_per_100": 3.89,
-    "mistakes_per_100": 2.19,
+    "moves": 416,
+    "blunders_per_100": 3.61,
+    "mistakes_per_100": 2.4,
     "phase_mix": {
      "opening": 0,
-     "middlegame": 54,
-     "endgame": 357
+     "middlegame": 55,
+     "endgame": 361
     }
    },
    {
     "from": 36,
     "to": 40,
-    "moves": 294,
-    "blunders_per_100": 2.38,
-    "mistakes_per_100": 2.38,
+    "moves": 299,
+    "blunders_per_100": 2.01,
+    "mistakes_per_100": 1.67,
     "phase_mix": {
      "opening": 0,
-     "middlegame": 14,
-     "endgame": 280
+     "middlegame": 11,
+     "endgame": 288
     }
    },
    {
     "from": 41,
     "to": 45,
-    "moves": 199,
-    "blunders_per_100": 2.01,
-    "mistakes_per_100": 2.01,
+    "moves": 204,
+    "blunders_per_100": 1.96,
+    "mistakes_per_100": 1.47,
     "phase_mix": {
      "opening": 0,
-     "middlegame": 6,
-     "endgame": 193
+     "middlegame": 5,
+     "endgame": 199
     }
    },
    {
     "from": 46,
     "to": 50,
-    "moves": 159,
+    "moves": 164,
     "blunders_per_100": 0.0,
     "mistakes_per_100": 0.0,
     "phase_mix": {
      "opening": 0,
      "middlegame": 0,
-     "endgame": 159
+     "endgame": 164
     }
    },
    {
     "from": 51,
     "to": 55,
-    "moves": 126,
-    "blunders_per_100": 1.59,
+    "moves": 131,
+    "blunders_per_100": 2.29,
     "mistakes_per_100": 0.0,
     "phase_mix": {
      "opening": 0,
      "middlegame": 0,
-     "endgame": 126
+     "endgame": 131
     }
    },
    {
     "from": 56,
     "to": null,
-    "moves": 234,
-    "blunders_per_100": 2.14,
-    "mistakes_per_100": 0.85,
+    "moves": 223,
+    "blunders_per_100": 2.24,
+    "mistakes_per_100": 0.45,
     "phase_mix": {
      "opening": 0,
      "middlegame": 0,
-     "endgame": 234
+     "endgame": 223
     }
    }
   ],
   "time_trouble": {
-   "moves_in_trouble": 138,
-   "moves_normal": 5267,
-   "blunder_rate_trouble": 5.07,
-   "blunder_rate_normal": 2.98,
-   "acc_trouble": 89.7,
-   "acc_normal": 89.6,
+   "moves_in_trouble": 141,
+   "moves_normal": 5285,
+   "blunder_rate_trouble": 4.96,
+   "blunder_rate_normal": 2.88,
+   "acc_trouble": 89.9,
+   "acc_normal": 89.7,
    "losses_on_time": 12,
    "games_reaching_trouble": null
   },
   "rapid_time_per_move": [
    {
     "moves": "1-5",
-    "avg_sec": 1.7
+    "avg_sec": 1.6
    },
    {
     "moves": "6-10",
@@ -4582,42 +4582,42 @@
    },
    {
     "moves": "26-30",
-    "avg_sec": 10.0
+    "avg_sec": 10.1
    },
    {
     "moves": "31-35",
-    "avg_sec": 7.9
+    "avg_sec": 8.3
    },
    {
     "moves": "36-40",
-    "avg_sec": 7.6
+    "avg_sec": 6.9
    }
   ],
-  "rapid_errors_fast": 61,
-  "rapid_errors_total": 187,
-  "rapid_avg_spent_on_errors": 13.1,
-  "rapid_clock_left_avg": 339.2,
-  "rapid_clock_left_nonwins_avg": 297.9,
+  "rapid_errors_fast": 62,
+  "rapid_errors_total": 179,
+  "rapid_avg_spent_on_errors": 13.0,
+  "rapid_clock_left_avg": 339.4,
+  "rapid_clock_left_nonwins_avg": 297.8,
   "rapid_nonwins_half_time_left": 27,
   "rapid_nonwins": 49,
   "rapid_base_time": 600,
   "eval_move10_by_color": {
-   "white": 164.6,
-   "black": -41.8
+   "white": 167.2,
+   "black": -51.6
   },
-  "rapid_avg_spent_all": 7.0,
+  "rapid_avg_spent_all": 6.9,
   "missed_motifs": [
+   [
+    "trapped_or_overloaded",
+    16
+   ],
    [
     "hanging",
     14
    ],
    [
-    "trapped_or_overloaded",
-    14
-   ],
-   [
     "fork",
-    12
+    10
    ],
    [
     "pin",
@@ -4639,64 +4639,64 @@
   "punish_motifs": [
    [
     "positional",
-    55
+    54
    ],
    [
     "hanging",
-    49
+    50
    ],
    [
     "trapped_or_overloaded",
-    32
+    29
    ],
    [
     "fork",
-    13
+    12
    ],
    [
     "skewer",
     5
    ],
    [
-    "pin",
+    "mate",
     3
    ],
    [
-    "discovered",
-    3
+    "pin",
+    2
    ],
    [
     "back_rank",
     2
    ],
    [
-    "mate",
+    "discovered",
     2
    ]
   ],
   "hung_piece_blunders": 56,
-  "n_blunders": 164,
+  "n_blunders": 159,
   "n_missed": 51,
   "openings": [
    {
     "color": "black",
     "opening": "Caro Kann Defense",
     "n": 47,
-    "w": 28,
+    "w": 29,
     "d": 1,
-    "l": 18,
-    "score": 60.6,
-    "avg_eval_move10": -13.0
+    "l": 17,
+    "score": 62.8,
+    "avg_eval_move10": -27.5
    },
    {
     "color": "white",
     "opening": "Ruy Lopez Opening",
-    "n": 19,
+    "n": 21,
     "w": 7,
     "d": 3,
-    "l": 9,
-    "score": 44.7,
-    "avg_eval_move10": 213.1
+    "l": 11,
+    "score": 40.5,
+    "avg_eval_move10": 212.2
    },
    {
     "color": "black",
@@ -4711,12 +4711,12 @@
    {
     "color": "white",
     "opening": "Modern Defense",
-    "n": 9,
-    "w": 6,
+    "n": 8,
+    "w": 5,
     "d": 1,
     "l": 2,
-    "score": 72.2,
-    "avg_eval_move10": 50.2
+    "score": 68.8,
+    "avg_eval_move10": 42.8
    },
    {
     "color": "black",
@@ -4730,6 +4730,16 @@
    },
    {
     "color": "white",
+    "opening": "French Defense",
+    "n": 6,
+    "w": 1,
+    "d": 0,
+    "l": 5,
+    "score": 16.7,
+    "avg_eval_move10": 293.2
+   },
+   {
+    "color": "white",
     "opening": "Alapin Sicilian Defense",
     "n": 6,
     "w": 3,
@@ -4740,13 +4750,13 @@
    },
    {
     "color": "white",
-    "opening": "French Defense",
-    "n": 5,
-    "w": 1,
-    "d": 0,
-    "l": 4,
-    "score": 20.0,
-    "avg_eval_move10": 309.5
+    "opening": "Scandinavian Defense",
+    "n": 4,
+    "w": 2,
+    "d": 1,
+    "l": 1,
+    "score": 62.5,
+    "avg_eval_move10": 217.5
    },
    {
     "color": "white",
@@ -4760,26 +4770,6 @@
    },
    {
     "color": "white",
-    "opening": "Kings Pawn Opening",
-    "n": 4,
-    "w": 3,
-    "d": 0,
-    "l": 1,
-    "score": 75.0,
-    "avg_eval_move10": 270.7
-   },
-   {
-    "color": "white",
-    "opening": "Scandinavian Defense",
-    "n": 4,
-    "w": 1,
-    "d": 1,
-    "l": 2,
-    "score": 37.5,
-    "avg_eval_move10": 267.2
-   },
-   {
-    "color": "white",
     "opening": "Caro Kann Defense",
     "n": 3,
     "w": 2,
@@ -4787,6 +4777,26 @@
     "l": 1,
     "score": 66.7,
     "avg_eval_move10": 461.7
+   },
+   {
+    "color": "white",
+    "opening": "Kings Pawn Opening",
+    "n": 3,
+    "w": 2,
+    "d": 0,
+    "l": 1,
+    "score": 66.7,
+    "avg_eval_move10": 440.0
+   },
+   {
+    "color": "white",
+    "opening": "Pirc Defense",
+    "n": 2,
+    "w": 1,
+    "d": 0,
+    "l": 1,
+    "score": 50.0,
+    "avg_eval_move10": 5.5
    },
    {
     "color": "white",
@@ -4827,16 +4837,6 @@
     "l": 0,
     "score": 100.0,
     "avg_eval_move10": 52.0
-   },
-   {
-    "color": "white",
-    "opening": "Alapin Sicilian Defense...5.d4 cxd4",
-    "n": 2,
-    "w": 1,
-    "d": 0,
-    "l": 1,
-    "score": 50.0,
-    "avg_eval_move10": 64.0
    },
    {
     "color": "black",
@@ -5000,16 +5000,6 @@
    },
    {
     "color": "white",
-    "opening": "Pirc Defense",
-    "n": 1,
-    "w": 1,
-    "d": 0,
-    "l": 0,
-    "score": 100.0,
-    "avg_eval_move10": -33.0
-   },
-   {
-    "color": "white",
     "opening": "Alapin Sicilian Defense...7.Bc4 Nb6",
     "n": 1,
     "w": 0,
@@ -5017,6 +5007,16 @@
     "l": 1,
     "score": 0.0,
     "avg_eval_move10": -606.0
+   },
+   {
+    "color": "white",
+    "opening": "Alapin Sicilian Defense...5.d4 cxd4",
+    "n": 1,
+    "w": 1,
+    "d": 0,
+    "l": 0,
+    "score": 100.0,
+    "avg_eval_move10": 41.0
    },
    {
     "color": "black",
@@ -5037,36 +5037,26 @@
     "l": 0,
     "score": 100.0,
     "avg_eval_move10": 26.0
-   },
-   {
-    "color": "black",
-    "opening": "Van t Kruijs Opening",
-    "n": 1,
-    "w": 0,
-    "d": 0,
-    "l": 1,
-    "score": 0.0,
-    "avg_eval_move10": 10.0
    }
   ],
   "first_moves": [
    {
     "color": "white",
     "line": "e4",
-    "n": 74,
-    "w": 39,
+    "n": 75,
+    "w": 38,
     "d": 5,
-    "l": 30,
-    "score": 56.1
+    "l": 32,
+    "score": 54.0
    },
    {
     "color": "black",
     "line": "1.e4 c6",
     "n": 47,
-    "w": 29,
+    "w": 30,
     "d": 1,
-    "l": 17,
-    "score": 62.8
+    "l": 16,
+    "score": 64.9
    },
    {
     "color": "black",
@@ -5098,11 +5088,11 @@
    {
     "color": "black",
     "line": "1.e3 c6",
-    "n": 2,
+    "n": 1,
     "w": 1,
     "d": 0,
-    "l": 1,
-    "score": 50.0
+    "l": 0,
+    "score": 100.0
    },
    {
     "color": "black",
@@ -5151,39 +5141,39 @@
    }
   ],
   "endgames": {
-   "n": 108,
-   "w": 48,
+   "n": 109,
+   "w": 49,
    "d": 8,
    "l": 52,
-   "score": 48.1,
+   "score": 48.6,
    "winning_entries": {
-    "n": 29,
-    "w": 20,
+    "n": 31,
+    "w": 21,
     "d": 1,
-    "l": 8,
-    "score": 70.7
+    "l": 9,
+    "score": 69.4
    },
    "equal_entries": {
     "n": 37,
-    "w": 17,
+    "w": 18,
     "d": 4,
-    "l": 16,
-    "score": 51.4
+    "l": 15,
+    "score": 54.1
    },
    "losing_entries": {
-    "n": 42,
-    "w": 11,
+    "n": 41,
+    "w": 10,
     "d": 3,
     "l": 28,
-    "score": 29.8
+    "score": 28.0
    }
   },
   "thrown_wins": {
-   "count": 32,
-   "losses": 30,
-   "of_games_with_winning_position": 105
+   "count": 33,
+   "losses": 31,
+   "of_games_with_winning_position": 106
   },
-  "comebacks": 30,
+  "comebacks": 29,
   "stalemates_given": 2
  },
  "errors": [
@@ -5289,6 +5279,40 @@
     "Rxd5",
     "Rae1",
     "Rd6"
+   ],
+   "time_trouble": false
+  },
+  {
+   "game_url": "https://www.chess.com/game/live/189159950128",
+   "date": "2026-12-09",
+   "time_class": "rapid",
+   "color": "white",
+   "opening": "Ruy Lopez Opening",
+   "fen": "8/6p1/R2b1pk1/7p/1p5P/4B1NK/P4PP1/3r4 w - - 0 37",
+   "played": "Ne4",
+   "played_uci": "g3e4",
+   "best": "Rb6",
+   "best_uci": "a6b6",
+   "pv": [
+    "Rb6",
+    "Bxg3",
+    "Kxg3",
+    "Ra1",
+    "Kf3",
+    "Rxa2"
+   ],
+   "move_no": 37,
+   "phase": "endgame",
+   "clock": 340.6,
+   "eval_before": 564,
+   "eval_after": -9999,
+   "loss": 88.5,
+   "opponent": "Ahmed-Kamal-Yousif",
+   "cls": "blunder",
+   "punish_motif": "mate",
+   "hung": [],
+   "punish": [
+    "Rh1#"
    ],
    "time_trouble": false
   },
@@ -5514,6 +5538,84 @@
     "Kf8",
     "Rb1",
     "Ke8"
+   ],
+   "time_trouble": false
+  },
+  {
+   "game_url": "https://www.chess.com/game/live/189160738424",
+   "date": "2026-12-09",
+   "time_class": "rapid",
+   "color": "white",
+   "opening": "French Defense",
+   "fen": "1nkr3r/Qp2q3/p3p3/2ppPpNp/7P/PR4P1/1PP5/2K2R2 w - - 2 30",
+   "played": "Qxc5+",
+   "played_uci": "a7c5",
+   "best": "Nxe6",
+   "best_uci": "g5e6",
+   "pv": [
+    "Nxe6",
+    "c4",
+    "Rb6",
+    "Rd7",
+    "Rxf5",
+    "d4"
+   ],
+   "move_no": 30,
+   "phase": "middlegame",
+   "clock": 384.3,
+   "eval_before": 563,
+   "eval_after": -677,
+   "loss": 81.2,
+   "opponent": "JaMs1686",
+   "cls": "blunder",
+   "punish_motif": "hanging",
+   "hung": [
+    "queen"
+   ],
+   "punish": [
+    "Qxc5",
+    "Rc3",
+    "Qxc3",
+    "bxc3"
+   ],
+   "time_trouble": false
+  },
+  {
+   "game_url": "https://www.chess.com/game/live/189162407760",
+   "date": "2026-12-09",
+   "time_class": "rapid",
+   "color": "white",
+   "opening": "Ruy Lopez Opening",
+   "fen": "4r1k1/3R3p/2n3pB/pp6/2p5/P4N2/1bB2PPP/6K1 w - - 2 26",
+   "played": "Rg7+",
+   "played_uci": "d7g7",
+   "best": "Kf1",
+   "best_uci": "g1f1",
+   "pv": [
+    "Kf1",
+    "a4",
+    "Ng5",
+    "Bf6",
+    "Be4",
+    "Ne7"
+   ],
+   "move_no": 26,
+   "phase": "middlegame",
+   "clock": 512.4,
+   "eval_before": 533,
+   "eval_after": -673,
+   "loss": 79.9,
+   "opponent": "cmkylp",
+   "cls": "blunder",
+   "punish_motif": "hanging",
+   "hung": [
+    "rook"
+   ],
+   "punish": [
+    "Bxg7",
+    "Bxg7",
+    "Kxg7",
+    "Kf1"
    ],
    "time_trouble": false
   },
@@ -6532,41 +6634,6 @@
    "time_trouble": false
   },
   {
-   "game_url": "https://www.chess.com/game/live/186112581464",
-   "date": "2026-10-28",
-   "time_class": "rapid",
-   "color": "black",
-   "opening": "Caro Kann Defense",
-   "fen": "r4rk1/pp2npbp/3Bp1pq/3p1n2/3P4/P1P2N1P/1P2BPP1/R2Q1RK1 b - - 18 19",
-   "played": "Rfd8",
-   "played_uci": "f8d8",
-   "best": "Nxd6",
-   "best_uci": "f5d6",
-   "pv": [
-    "Nxd6",
-    "h4",
-    "Rfd8",
-    "g3",
-    "Bf8",
-    "Re1"
-   ],
-   "move_no": 19,
-   "phase": "middlegame",
-   "clock": 521.2,
-   "eval_before": 716,
-   "eval_after": -75,
-   "loss": 50.2,
-   "opponent": "magend",
-   "cls": "blunder",
-   "punish_motif": "positional",
-   "hung": [],
-   "punish": [
-    "Bh2",
-    "Nc6"
-   ],
-   "time_trouble": false
-  },
-  {
    "game_url": "https://www.chess.com/game/live/189041714976",
    "date": "2026-12-08",
    "time_class": "bullet",
@@ -6597,6 +6664,42 @@
    "hung": [],
    "punish": [],
    "time_trouble": true
+  },
+  {
+   "game_url": "https://www.chess.com/game/live/189224982294",
+   "date": "2026-12-10",
+   "time_class": "rapid",
+   "color": "black",
+   "opening": "Caro Kann Defense",
+   "fen": "r4r1k/1p1N1p1p/p7/2b5/8/P6P/1PP1nPP1/3R1R1K b - - 10 22",
+   "played": "Bxf2",
+   "played_uci": "c5f2",
+   "best": "Rfc8",
+   "best_uci": "f8c8",
+   "pv": [
+    "Rfc8",
+    "g3"
+   ],
+   "move_no": 22,
+   "phase": "middlegame",
+   "clock": 487.9,
+   "eval_before": 117,
+   "eval_after": -537,
+   "loss": 48.4,
+   "opponent": "DmitryDragin",
+   "cls": "blunder",
+   "punish_motif": "hanging",
+   "hung": [
+    "bishop",
+    "rook"
+   ],
+   "punish": [
+    "Rxf2",
+    "Rfe8",
+    "Rxf7",
+    "Kg8"
+   ],
+   "time_trouble": false
   },
   {
    "game_url": "https://www.chess.com/game/live/189043593732",
@@ -6944,39 +7047,6 @@
    "punish": [
     "Rxf3",
     "Ke2"
-   ],
-   "time_trouble": false
-  },
-  {
-   "game_url": "https://www.chess.com/game/live/186112174632",
-   "date": "2026-10-28",
-   "time_class": "rapid",
-   "color": "black",
-   "opening": "Caro Kann Defense",
-   "fen": "r4rk1/p3qpbp/4p1p1/2pN4/1P6/P4Q1P/2P1RPP1/3R2K1 b - - 0 18",
-   "played": "Qb7",
-   "played_uci": "e7b7",
-   "best": "Qg5",
-   "best_uci": "e7g5",
-   "pv": [
-    "Qg5",
-    "Qg4"
-   ],
-   "move_no": 18,
-   "phase": "middlegame",
-   "clock": 546.5,
-   "eval_before": 35,
-   "eval_after": -742,
-   "loss": 47.1,
-   "opponent": "mobin1966",
-   "cls": "blunder",
-   "punish_motif": "discovered",
-   "hung": [],
-   "punish": [
-    "Nf6+",
-    "Bxf6",
-    "Qxb7",
-    "Bc3"
    ],
    "time_trouble": false
   },
@@ -7369,43 +7439,6 @@
    "punish": [
     "Qa1",
     "Qxa1+"
-   ],
-   "time_trouble": false
-  },
-  {
-   "game_url": "https://www.chess.com/game/live/186111340326",
-   "date": "2026-10-28",
-   "time_class": "rapid",
-   "color": "white",
-   "opening": "Scandinavian Defense",
-   "fen": "1k2r3/ppq1rpp1/2p3p1/3p2P1/3P2Q1/7P/PPP2P2/2KRR3 w - - 2 23",
-   "played": "h4",
-   "played_uci": "h3h4",
-   "best": "Rxe7",
-   "best_uci": "e1e7",
-   "pv": [
-    "Rxe7",
-    "Rxe7",
-    "Qg3",
-    "Re4",
-    "Rd3",
-    "Qf4+"
-   ],
-   "move_no": 23,
-   "phase": "endgame",
-   "clock": 478.6,
-   "eval_before": 0,
-   "eval_after": -759,
-   "loss": 44.2,
-   "opponent": "DonOres",
-   "cls": "blunder",
-   "punish_motif": "pin",
-   "hung": [],
-   "punish": [
-    "Rxe1",
-    "Qg3",
-    "R1e2",
-    "Qxc7+"
    ],
    "time_trouble": false
   },
@@ -8493,41 +8526,6 @@
    "time_trouble": false
   },
   {
-   "game_url": "https://www.chess.com/game/live/186114260926",
-   "date": "2026-10-28",
-   "time_class": "rapid",
-   "color": "black",
-   "opening": "Caro Kann Defense",
-   "fen": "2r3k1/1q3pbp/6p1/p7/3PRB2/2P3P1/P1Q3P1/6K1 b - - 0 28",
-   "played": "Rxc3",
-   "played_uci": "c8c3",
-   "best": "f5",
-   "best_uci": "f7f5",
-   "pv": [
-    "f5",
-    "Re1"
-   ],
-   "move_no": 28,
-   "phase": "endgame",
-   "clock": 441.6,
-   "eval_before": -39,
-   "eval_after": -760,
-   "loss": 40.7,
-   "opponent": "GjergjiKristo",
-   "cls": "blunder",
-   "punish_motif": "positional",
-   "hung": [
-    "rook"
-   ],
-   "punish": [
-    "Re8+",
-    "Bf8",
-    "Qxc3",
-    "Qb1+"
-   ],
-   "time_trouble": false
-  },
-  {
    "game_url": "https://www.chess.com/game/live/189144600564",
    "date": "2026-12-09",
    "time_class": "bullet",
@@ -8701,39 +8699,6 @@
     "Kxh5",
     "e2",
     "Re8+"
-   ],
-   "time_trouble": false
-  },
-  {
-   "game_url": "https://www.chess.com/game/live/186112581464",
-   "date": "2026-10-28",
-   "time_class": "rapid",
-   "color": "black",
-   "opening": "Caro Kann Defense",
-   "fen": "6k1/3rqr1p/p3p2Q/1p1p1ppB/3P3n/P1P3BP/1P4P1/4R2K b - - 1 39",
-   "played": "Rg7",
-   "played_uci": "f7g7",
-   "best": "Qf6",
-   "best_uci": "e7f6",
-   "pv": [
-    "Qf6",
-    "Bxf7+"
-   ],
-   "move_no": 39,
-   "phase": "middlegame",
-   "clock": 262.9,
-   "eval_before": -10,
-   "eval_after": -633,
-   "loss": 40.2,
-   "opponent": "magend",
-   "cls": "blunder",
-   "punish_motif": "trapped_or_overloaded",
-   "hung": [],
-   "punish": [
-    "Rxe6",
-    "f4",
-    "Rxe7",
-    "Rdxe7"
    ],
    "time_trouble": false
   },
@@ -8981,41 +8946,6 @@
    "time_trouble": false
   },
   {
-   "game_url": "https://www.chess.com/game/live/186113530674",
-   "date": "2026-10-28",
-   "time_class": "rapid",
-   "color": "white",
-   "opening": "Alapin Sicilian Defense...5.d4 cxd4",
-   "fen": "r3r3/1p4pk/p1nR3p/2B5/1P2b3/P4N1P/3R1PP1/6K1 w - - 7 27",
-   "played": "Ng5+",
-   "played_uci": "f3g5",
-   "best": "Nh4",
-   "best_uci": "f3h4",
-   "pv": [
-    "Nh4",
-    "Ne5"
-   ],
-   "move_no": 27,
-   "phase": "middlegame",
-   "clock": 422.9,
-   "eval_before": 110,
-   "eval_after": -355,
-   "loss": 38.7,
-   "opponent": "Marksman87",
-   "cls": "blunder",
-   "punish_motif": "hanging",
-   "hung": [
-    "knight"
-   ],
-   "punish": [
-    "hxg5",
-    "f3",
-    "Bg6",
-    "Rd7"
-   ],
-   "time_trouble": false
-  },
-  {
    "game_url": "https://www.chess.com/game/live/186201826274",
    "date": "2026-10-30",
    "time_class": "rapid",
@@ -9228,39 +9158,6 @@
    "time_trouble": false
   },
   {
-   "game_url": "https://www.chess.com/game/live/186108902896",
-   "date": "2026-10-28",
-   "time_class": "rapid",
-   "color": "white",
-   "opening": "Modern Defense",
-   "fen": "2rqb1k1/6bp/p3p1p1/Pp1pPr2/1P1P4/5N2/5PP1/R1BQ1RK1 w - - 0 23",
-   "played": "Bg5",
-   "played_uci": "c1g5",
-   "best": "g4",
-   "best_uci": "g2g4",
-   "pv": [
-    "g4",
-    "Rf8"
-   ],
-   "move_no": 23,
-   "phase": "middlegame",
-   "clock": 434.0,
-   "eval_before": 21,
-   "eval_after": -488,
-   "loss": 37.7,
-   "opponent": "Jodirt_32",
-   "cls": "blunder",
-   "punish_motif": "trapped_or_overloaded",
-   "hung": [],
-   "punish": [
-    "Rxg5",
-    "Nxg5",
-    "Qxg5",
-    "Rc1"
-   ],
-   "time_trouble": false
-  },
-  {
    "game_url": "https://www.chess.com/game/live/188873350184",
    "date": "2026-12-06",
    "time_class": "rapid",
@@ -9294,6 +9191,76 @@
    "punish": [
     "gxf6",
     "Rh5"
+   ],
+   "time_trouble": false
+  },
+  {
+   "game_url": "https://www.chess.com/game/live/189163730032",
+   "date": "2026-12-09",
+   "time_class": "rapid",
+   "color": "black",
+   "opening": "Caro Kann Defense",
+   "fen": "r4rk1/ppb2ppp/2p1p2q/4P3/3PNR2/2P4P/PP3QP1/R5K1 b - - 2 20",
+   "played": "Rad8",
+   "played_uci": "a8d8",
+   "best": "f5",
+   "best_uci": "f7f5",
+   "pv": [
+    "f5",
+    "Nc5"
+   ],
+   "move_no": 20,
+   "phase": "middlegame",
+   "clock": 506.2,
+   "eval_before": 9,
+   "eval_after": -504,
+   "loss": 37.3,
+   "opponent": "Hjs1381512682",
+   "cls": "blunder",
+   "punish_motif": "positional",
+   "hung": [],
+   "punish": [
+    "Rh4",
+    "Qg6",
+    "Rg4",
+    "Qh6"
+   ],
+   "time_trouble": false
+  },
+  {
+   "game_url": "https://www.chess.com/game/live/189163730032",
+   "date": "2026-12-09",
+   "time_class": "rapid",
+   "color": "black",
+   "opening": "Caro Kann Defense",
+   "fen": "3r2k1/pp4Pp/1bp5/8/3PN3/7P/PP4P1/R5K1 b - - 2 27",
+   "played": "Bxd4+",
+   "played_uci": "b6d4",
+   "best": "Rxd4",
+   "best_uci": "d8d4",
+   "pv": [
+    "Rxd4",
+    "Nf2",
+    "Rd2",
+    "Rf1",
+    "Rxb2",
+    "a4"
+   ],
+   "move_no": 27,
+   "phase": "endgame",
+   "clock": 441.7,
+   "eval_before": 522,
+   "eval_after": 0,
+   "loss": 37.2,
+   "opponent": "Hjs1381512682",
+   "cls": "blunder",
+   "punish_motif": "positional",
+   "hung": [],
+   "punish": [
+    "Kf1",
+    "Rd5",
+    "Rd1",
+    "Bxb2"
    ],
    "time_trouble": false
   },
@@ -9705,41 +9672,6 @@
    "time_trouble": false
   },
   {
-   "game_url": "https://www.chess.com/game/live/186112581464",
-   "date": "2026-10-28",
-   "time_class": "rapid",
-   "color": "black",
-   "opening": "Caro Kann Defense",
-   "fen": "5rk1/3rq2p/p3p1p1/1p1p1p2/3P3n/P1P3BP/1P1QB1P1/4R2K b - - 2 37",
-   "played": "Rf7",
-   "played_uci": "f8f7",
-   "best": "g5",
-   "best_uci": "g6g5",
-   "pv": [
-    "g5",
-    "a4",
-    "Rb7",
-    "b3",
-    "Ng6",
-    "Bf3"
-   ],
-   "move_no": 37,
-   "phase": "middlegame",
-   "clock": 287.6,
-   "eval_before": 314,
-   "eval_after": -98,
-   "loss": 35.0,
-   "opponent": "magend",
-   "cls": "blunder",
-   "punish_motif": "positional",
-   "hung": [],
-   "punish": [
-    "Bf4",
-    "h6"
-   ],
-   "time_trouble": false
-  },
-  {
    "game_url": "https://www.chess.com/game/live/187099950488",
    "date": "2026-11-13",
    "time_class": "rapid",
@@ -9769,45 +9701,6 @@
     "Kd4",
     "h8=Q",
     "Nd3+"
-   ],
-   "time_trouble": false
-  },
-  {
-   "game_url": "https://www.chess.com/game/live/186110548542",
-   "date": "2026-10-28",
-   "time_class": "rapid",
-   "color": "black",
-   "opening": "Van t Kruijs Opening",
-   "fen": "2kr3r/pp1q1pp1/2pb4/3p2n1/3PpN1p/PP2P3/1BPNQP2/2K3RR b - - 3 20",
-   "played": "f5",
-   "played_uci": "f7f5",
-   "best": "f6",
-   "best_uci": "f7f6",
-   "pv": [
-    "f6",
-    "Qg4",
-    "h3",
-    "c4",
-    "Bc7",
-    "a4"
-   ],
-   "move_no": 20,
-   "phase": "middlegame",
-   "clock": 448.6,
-   "eval_before": -109,
-   "eval_after": -777,
-   "loss": 34.7,
-   "opponent": "aa136552",
-   "cls": "blunder",
-   "punish_motif": "hanging",
-   "hung": [
-    "knight"
-   ],
-   "punish": [
-    "Rxg5",
-    "Bxf4",
-    "exf4",
-    "Qf7"
    ],
    "time_trouble": false
   },
@@ -9880,43 +9773,6 @@
     "f6",
     "Qa7",
     "Kf7"
-   ],
-   "time_trouble": false
-  },
-  {
-   "game_url": "https://www.chess.com/game/live/186112174632",
-   "date": "2026-10-28",
-   "time_class": "rapid",
-   "color": "black",
-   "opening": "Caro Kann Defense",
-   "fen": "r4rk1/p3qpbp/2p1p1p1/3p4/1P6/P1N2Q1P/2P1RPP1/3R2K1 b - - 0 17",
-   "played": "c5",
-   "played_uci": "c6c5",
-   "best": "a5",
-   "best_uci": "a7a5",
-   "pv": [
-    "a5",
-    "Na2",
-    "axb4",
-    "Nxb4",
-    "Qd6",
-    "c4"
-   ],
-   "move_no": 17,
-   "phase": "middlegame",
-   "clock": 554.8,
-   "eval_before": 504,
-   "eval_after": 24,
-   "loss": 34.3,
-   "opponent": "mobin1966",
-   "cls": "blunder",
-   "punish_motif": "trapped_or_overloaded",
-   "hung": [],
-   "punish": [
-    "Nxd5",
-    "Qg5",
-    "Qg4",
-    "Qd8"
    ],
    "time_trouble": false
   },
@@ -10090,6 +9946,43 @@
    "time_trouble": false
   },
   {
+   "game_url": "https://www.chess.com/game/live/189163730032",
+   "date": "2026-12-09",
+   "time_class": "rapid",
+   "color": "black",
+   "opening": "Caro Kann Defense",
+   "fen": "8/8/7P/3k4/6K1/6P1/8/r7 b - - 0 54",
+   "played": "Rh1",
+   "played_uci": "a1h1",
+   "best": "Ke6",
+   "best_uci": "d5e6",
+   "pv": [
+    "Ke6",
+    "Kg5",
+    "Kf7",
+    "Kf5",
+    "Rh1",
+    "Ke5"
+   ],
+   "move_no": 54,
+   "phase": "endgame",
+   "clock": 253.8,
+   "eval_before": 430,
+   "eval_after": 0,
+   "loss": 33.0,
+   "opponent": "Hjs1381512682",
+   "cls": "blunder",
+   "punish_motif": "positional",
+   "hung": [],
+   "punish": [
+    "Kg5",
+    "Ke6",
+    "Kg6",
+    "Rg1"
+   ],
+   "time_trouble": false
+  },
+  {
    "game_url": "https://www.chess.com/game/live/189036423818",
    "date": "2026-12-08",
    "time_class": "bullet",
@@ -10156,41 +10049,6 @@
    "punish": [
     "Qxd5",
     "Nd7"
-   ],
-   "time_trouble": false
-  },
-  {
-   "game_url": "https://www.chess.com/game/live/186111340326",
-   "date": "2026-10-28",
-   "time_class": "rapid",
-   "color": "white",
-   "opening": "Scandinavian Defense",
-   "fen": "8/1p3pp1/pkp3q1/3p4/3Pr3/P7/1PP2P1Q/1K1R4 w - - 0 33",
-   "played": "Rg1",
-   "played_uci": "d1g1",
-   "best": "Qb8",
-   "best_uci": "h2b8",
-   "pv": [
-    "Qb8",
-    "a5",
-    "Qd8+",
-    "Ka6",
-    "Qa8+",
-    "Kb6"
-   ],
-   "move_no": 33,
-   "phase": "endgame",
-   "clock": 407.4,
-   "eval_before": 151,
-   "eval_after": -220,
-   "loss": 32.8,
-   "opponent": "DonOres",
-   "cls": "blunder",
-   "punish_motif": "positional",
-   "hung": [],
-   "punish": [
-    "Qf6",
-    "Rg3"
    ],
    "time_trouble": false
   },
@@ -10395,43 +10253,6 @@
    "punish": [
     "Bd4",
     "Ng4"
-   ],
-   "time_trouble": false
-  },
-  {
-   "game_url": "https://www.chess.com/game/live/186110983600",
-   "date": "2026-10-28",
-   "time_class": "rapid",
-   "color": "white",
-   "opening": "Kings Pawn Opening",
-   "fen": "r4rk1/ppp1qppp/1bn2n2/8/8/2P5/PP2NPPP/RNBQR1K1 w - - 3 13",
-   "played": "Bg5",
-   "played_uci": "c1g5",
-   "best": "Bf4",
-   "best_uci": "c1f4",
-   "pv": [
-    "Bf4",
-    "Ng4",
-    "Bg3",
-    "Rad8",
-    "Nd4",
-    "Qd7"
-   ],
-   "move_no": 13,
-   "phase": "middlegame",
-   "clock": 563.0,
-   "eval_before": -135,
-   "eval_after": -746,
-   "loss": 31.8,
-   "opponent": "nypj2006",
-   "cls": "blunder",
-   "punish_motif": "fork",
-   "hung": [],
-   "punish": [
-    "Bxf2+",
-    "Kf1",
-    "Rfe8",
-    "Nd2"
    ],
    "time_trouble": false
   },
@@ -11350,45 +11171,6 @@
    "time_trouble": false
   },
   {
-   "game_url": "https://www.chess.com/game/live/186111340326",
-   "date": "2026-10-28",
-   "time_class": "rapid",
-   "color": "white",
-   "opening": "Scandinavian Defense",
-   "fen": "8/1p3p2/pkp1q1p1/3p4/3Pr3/P1P3Q1/1P3P2/1K4R1 w - - 2 36",
-   "played": "Qh4",
-   "played_uci": "g3h4",
-   "best": "Ka2",
-   "best_uci": "b1a2",
-   "pv": [
-    "Ka2",
-    "Re2",
-    "a4",
-    "Qe7",
-    "Rd1",
-    "Ka5"
-   ],
-   "move_no": 36,
-   "phase": "endgame",
-   "clock": 335.1,
-   "eval_before": -195,
-   "eval_after": -824,
-   "loss": 28.2,
-   "opponent": "DonOres",
-   "cls": "mistake",
-   "punish_motif": "hanging",
-   "hung": [
-    "queen"
-   ],
-   "punish": [
-    "Rxh4",
-    "Ka1",
-    "Qc8",
-    "Re1"
-   ],
-   "time_trouble": false
-  },
-  {
    "game_url": "https://www.chess.com/game/live/189145449510",
    "date": "2026-12-09",
    "time_class": "bullet",
@@ -11486,76 +11268,6 @@
     "Qxg4",
     "Bxg4",
     "b4"
-   ],
-   "time_trouble": false
-  },
-  {
-   "game_url": "https://www.chess.com/game/live/186110548542",
-   "date": "2026-10-28",
-   "time_class": "rapid",
-   "color": "black",
-   "opening": "Van t Kruijs Opening",
-   "fen": "r3k2r/pp1nqppp/2pb1n2/3p1b2/3Pp3/PP2P1PP/1BPNNPB1/R2QK2R b KQkq - 0 11",
-   "played": "Nh5",
-   "played_uci": "f6h5",
-   "best": "h5",
-   "best_uci": "h7h5",
-   "pv": [
-    "h5",
-    "c4",
-    "O-O",
-    "Nf4",
-    "Bxf4",
-    "gxf4"
-   ],
-   "move_no": 11,
-   "phase": "opening",
-   "clock": 521.3,
-   "eval_before": 140,
-   "eval_after": -167,
-   "loss": 27.5,
-   "opponent": "aa136552",
-   "cls": "mistake",
-   "punish_motif": "fork",
-   "hung": [],
-   "punish": [
-    "g4",
-    "Qg5"
-   ],
-   "time_trouble": false
-  },
-  {
-   "game_url": "https://www.chess.com/game/live/186110983600",
-   "date": "2026-10-28",
-   "time_class": "rapid",
-   "color": "white",
-   "opening": "Kings Pawn Opening",
-   "fen": "r3k1nr/ppp1qppp/1bnp4/8/3PP1b1/2P2N2/PP2BPPP/RNBQK2R w KQkq - 3 8",
-   "played": "e5",
-   "played_uci": "e4e5",
-   "best": "h3",
-   "best_uci": "h2h3",
-   "pv": [
-    "h3",
-    "Bh5",
-    "O-O",
-    "Nf6",
-    "Re1",
-    "O-O-O"
-   ],
-   "move_no": 8,
-   "phase": "opening",
-   "clock": 575.7,
-   "eval_before": 300,
-   "eval_after": -25,
-   "loss": 27.4,
-   "opponent": "nypj2006",
-   "cls": "mistake",
-   "punish_motif": "trapped_or_overloaded",
-   "hung": [],
-   "punish": [
-    "dxe5",
-    "dxe5"
    ],
    "time_trouble": false
   },
@@ -11727,6 +11439,41 @@
    "punish": [
     "Re1",
     "e5"
+   ],
+   "time_trouble": false
+  },
+  {
+   "game_url": "https://www.chess.com/game/live/189222424820",
+   "date": "2026-12-10",
+   "time_class": "rapid",
+   "color": "white",
+   "opening": "Pirc Defense",
+   "fen": "r6r/1p3ppk/4p2p/pQP3b1/K1BP4/P1q5/8/R2R4 w - - 5 35",
+   "played": "Rac1",
+   "played_uci": "a1c1",
+   "best": "Rab1",
+   "best_uci": "a1b1",
+   "pv": [
+    "Rab1",
+    "Qe3"
+   ],
+   "move_no": 35,
+   "phase": "middlegame",
+   "clock": 79.2,
+   "eval_before": -159,
+   "eval_after": -631,
+   "loss": 26.8,
+   "opponent": "Ennovie-Love",
+   "cls": "mistake",
+   "punish_motif": "hanging",
+   "hung": [
+    "rook"
+   ],
+   "punish": [
+    "Bxc1",
+    "Qb1+",
+    "g6",
+    "Qxc1"
    ],
    "time_trouble": false
   },
@@ -12612,33 +12359,39 @@
    "time_trouble": false
   },
   {
-   "game_url": "https://www.chess.com/game/live/186112581464",
-   "date": "2026-10-28",
+   "game_url": "https://www.chess.com/game/live/189160738424",
+   "date": "2026-12-09",
    "time_class": "rapid",
-   "color": "black",
-   "opening": "Caro Kann Defense",
-   "fen": "r4rk1/pp3pbp/2n1pqp1/3p1n2/3P4/P1P4P/1P1NBPPB/R2Q1RK1 b - - 12 16",
-   "played": "Nce7",
-   "played_uci": "c6e7",
-   "best": "Rfd8",
-   "best_uci": "f8d8",
+   "color": "white",
+   "opening": "French Defense",
+   "fen": "2kr1n1r/1pp1qp2/p3b3/3pPpNp/3N3P/P5P1/1PP2Q2/2KR1R2 w - - 6 26",
+   "played": "Ndxe6",
+   "played_uci": "d4e6",
+   "best": "Nxf5",
+   "best_uci": "d4f5",
    "pv": [
-    "Rfd8",
-    "Nf3"
+    "Nxf5",
+    "Bxf5",
+    "Qxf5+",
+    "Ne6",
+    "Qxf7",
+    "Rhe8"
    ],
-   "move_no": 16,
+   "move_no": 26,
    "phase": "middlegame",
-   "clock": 548.5,
-   "eval_before": -47,
-   "eval_after": -360,
-   "loss": 24.7,
-   "opponent": "magend",
+   "clock": 416.9,
+   "eval_before": 292,
+   "eval_after": -1,
+   "loss": 24.6,
+   "opponent": "JaMs1686",
    "cls": "mistake",
-   "punish_motif": "positional",
-   "hung": [],
+   "punish_motif": "hanging",
+   "hung": [
+    "knight"
+   ],
    "punish": [
-    "g4",
-    "Bh6"
+    "fxe6",
+    "c4"
    ],
    "time_trouble": false
   },
@@ -12923,41 +12676,6 @@
    "time_trouble": false
   },
   {
-   "game_url": "https://www.chess.com/game/live/186108902896",
-   "date": "2026-10-28",
-   "time_class": "rapid",
-   "color": "white",
-   "opening": "Modern Defense",
-   "fen": "4bk2/7p/6p1/bp1Q4/2p5/5P2/5P2/6K1 w - - 8 41",
-   "played": "Qd6+",
-   "played_uci": "d5d6",
-   "best": "Qc5+",
-   "best_uci": "d5c5",
-   "pv": [
-    "Qc5+",
-    "Kg8",
-    "Qa3",
-    "Bb6",
-    "f4",
-    "c3"
-   ],
-   "move_no": 41,
-   "phase": "endgame",
-   "clock": 298.0,
-   "eval_before": 531,
-   "eval_after": 150,
-   "loss": 24.1,
-   "opponent": "Jodirt_32",
-   "cls": "mistake",
-   "punish_motif": "positional",
-   "hung": [],
-   "punish": [
-    "Kf7",
-    "f4"
-   ],
-   "time_trouble": false
-  },
-  {
    "game_url": "https://www.chess.com/game/live/189044706490",
    "date": "2026-12-08",
    "time_class": "rapid",
@@ -13160,41 +12878,6 @@
    "punish": [
     "Bxd5",
     "Nxd5"
-   ],
-   "time_trouble": false
-  },
-  {
-   "game_url": "https://www.chess.com/game/live/186108902896",
-   "date": "2026-10-28",
-   "time_class": "rapid",
-   "color": "white",
-   "opening": "Modern Defense",
-   "fen": "5bk1/5b2/6p1/8/1p1Q2K1/2p2P2/5P2/8 w - - 15 56",
-   "played": "Kg5",
-   "played_uci": "g4g5",
-   "best": "Qd3",
-   "best_uci": "d4d3",
-   "pv": [
-    "Qd3",
-    "Be7",
-    "Qe4",
-    "Kf8",
-    "Qa8+",
-    "Kg7"
-   ],
-   "move_no": 56,
-   "phase": "endgame",
-   "clock": 206.3,
-   "eval_before": 0,
-   "eval_after": -270,
-   "loss": 23.0,
-   "opponent": "Jodirt_32",
-   "cls": "mistake",
-   "punish_motif": "positional",
-   "hung": [],
-   "punish": [
-    "c2",
-    "Qd2"
    ],
    "time_trouble": false
   },
@@ -13403,43 +13086,6 @@
    "time_trouble": false
   },
   {
-   "game_url": "https://www.chess.com/game/live/186108902896",
-   "date": "2026-10-28",
-   "time_class": "rapid",
-   "color": "white",
-   "opening": "Modern Defense",
-   "fen": "4b3/6kp/6p1/bp1Q4/2p5/5P2/5P2/6K1 w - - 4 39",
-   "played": "Qe5+",
-   "played_uci": "d5e5",
-   "best": "Qa8",
-   "best_uci": "d5a8",
-   "pv": [
-    "Qa8",
-    "c3",
-    "Qxa5",
-    "b4",
-    "Qxb4",
-    "c2"
-   ],
-   "move_no": 39,
-   "phase": "endgame",
-   "clock": 330.2,
-   "eval_before": 613,
-   "eval_after": 205,
-   "loss": 22.5,
-   "opponent": "Jodirt_32",
-   "cls": "mistake",
-   "punish_motif": "positional",
-   "hung": [],
-   "punish": [
-    "Kf7",
-    "Qh8",
-    "h5",
-    "Qh7+"
-   ],
-   "time_trouble": false
-  },
-  {
    "game_url": "https://www.chess.com/game/live/189041075388",
    "date": "2026-12-08",
    "time_class": "bullet",
@@ -13471,6 +13117,41 @@
    "punish": [
     "Ne7",
     "Re1"
+   ],
+   "time_trouble": false
+  },
+  {
+   "game_url": "https://www.chess.com/game/live/189159950128",
+   "date": "2026-12-09",
+   "time_class": "rapid",
+   "color": "white",
+   "opening": "Ruy Lopez Opening",
+   "fen": "3r1rk1/5pp1/p4b1p/npp5/8/4BNNP/PPb2PP1/R3R1K1 w - - 0 21",
+   "played": "Bxc5",
+   "played_uci": "e3c5",
+   "best": "Rac1",
+   "best_uci": "a1c1",
+   "pv": [
+    "Rac1",
+    "Bg6",
+    "Bxc5",
+    "Bxb2",
+    "Bxf8",
+    "Bxc1"
+   ],
+   "move_no": 21,
+   "phase": "middlegame",
+   "clock": 539.6,
+   "eval_before": -37,
+   "eval_after": -308,
+   "loss": 22.3,
+   "opponent": "Ahmed-Kamal-Yousif",
+   "cls": "mistake",
+   "punish_motif": "hanging",
+   "hung": [],
+   "punish": [
+    "Bxb2",
+    "Bxf8"
    ],
    "time_trouble": false
   },
@@ -13584,39 +13265,33 @@
    "time_trouble": false
   },
   {
-   "game_url": "https://www.chess.com/game/live/186113530674",
-   "date": "2026-10-28",
+   "game_url": "https://www.chess.com/game/live/189222424820",
+   "date": "2026-12-10",
    "time_class": "rapid",
    "color": "white",
-   "opening": "Alapin Sicilian Defense...5.d4 cxd4",
-   "fen": "r1bqk2r/pp2bpp1/n1n1p2p/4p3/1P1P4/P1N2N2/5PPP/RBBQ1RK1 w kq - 0 13",
-   "played": "dxe5",
-   "played_uci": "d4e5",
-   "best": "b5",
-   "best_uci": "b4b5",
+   "opening": "Pirc Defense",
+   "fen": "r3k2r/pp1nbpp1/2ppp2p/q3Pb2/2BP4/P1N2N2/1PPQ1PPP/R3R1K1 w kq - 0 12",
+   "played": "b4",
+   "played_uci": "b2b4",
+   "best": "exd6",
+   "best_uci": "e5d6",
    "pv": [
-    "b5",
-    "Qa5",
-    "Be4",
-    "Nxd4",
-    "bxa6",
-    "Qxc3"
+    "exd6",
+    "Bf6"
    ],
-   "move_no": 13,
-   "phase": "middlegame",
-   "clock": 552.0,
-   "eval_before": 439,
-   "eval_after": 126,
-   "loss": 22.0,
-   "opponent": "Marksman87",
+   "move_no": 12,
+   "phase": "opening",
+   "clock": 512.2,
+   "eval_before": 246,
+   "eval_after": -6,
+   "loss": 21.8,
+   "opponent": "Ennovie-Love",
    "cls": "mistake",
-   "punish_motif": "pin",
+   "punish_motif": "positional",
    "hung": [],
    "punish": [
-    "Qxd1",
-    "Rxd1",
-    "Nc7",
-    "Be3"
+    "Qc7",
+    "exd6"
    ],
    "time_trouble": false
   },
@@ -13938,33 +13613,39 @@
    "time_trouble": false
   },
   {
-   "game_url": "https://www.chess.com/game/live/186108902896",
-   "date": "2026-10-28",
+   "game_url": "https://www.chess.com/game/live/189222424820",
+   "date": "2026-12-10",
    "time_class": "rapid",
    "color": "white",
-   "opening": "Modern Defense",
-   "fen": "2rqbrk1/5pbp/p3p1p1/Pp1pPn1P/1P1P4/3B1N2/5PP1/R1BQ1RK1 w - - 1 21",
-   "played": "hxg6",
-   "played_uci": "h5g6",
-   "best": "Bxf5",
-   "best_uci": "d3f5",
+   "opening": "Pirc Defense",
+   "fen": "r3k2r/ppq2pp1/2pbp2p/3n4/1P1P4/PB3P1P/2PQ1P2/R2NR1K1 w kq - 3 18",
+   "played": "c4",
+   "played_uci": "c2c4",
+   "best": "Bxd5",
+   "best_uci": "b3d5",
    "pv": [
-    "Bxf5",
-    "gxf5"
+    "Bxd5",
+    "cxd5",
+    "Nc3",
+    "O-O",
+    "Nb5",
+    "Bh2+"
    ],
-   "move_no": 21,
+   "move_no": 18,
    "phase": "middlegame",
-   "clock": 452.9,
-   "eval_before": 397,
-   "eval_after": 110,
-   "loss": 21.2,
-   "opponent": "Jodirt_32",
+   "clock": 439.1,
+   "eval_before": -186,
+   "eval_after": -530,
+   "loss": 21.1,
+   "opponent": "Ennovie-Love",
    "cls": "mistake",
-   "punish_motif": "hanging",
+   "punish_motif": "positional",
    "hung": [],
    "punish": [
-    "fxg6",
-    "Bg5"
+    "Nf4",
+    "Ne3",
+    "Qd8",
+    "d5"
    ],
    "time_trouble": false
   },
@@ -14385,6 +14066,41 @@
     "Rxc8"
    ],
    "time_trouble": false
+  },
+  {
+   "game_url": "https://www.chess.com/game/live/189159950128",
+   "date": "2026-12-09",
+   "time_class": "rapid",
+   "color": "white",
+   "opening": "Ruy Lopez Opening",
+   "fen": "r2qk2r/2pbbpp1/p1np1n1p/1p6/3PP3/1B3N2/PP3PPP/RNBQR1K1 w kq - 2 11",
+   "played": "Nbd2",
+   "played_uci": "b1d2",
+   "best": "e5",
+   "best_uci": "e4e5",
+   "pv": [
+    "e5",
+    "dxe5",
+    "dxe5",
+    "Nh7",
+    "Qd5",
+    "O-O"
+   ],
+   "move_no": 11,
+   "phase": "opening",
+   "clock": 583.4,
+   "eval_before": 395,
+   "eval_after": 121,
+   "loss": 20.1,
+   "opponent": "Ahmed-Kamal-Yousif",
+   "cls": "mistake",
+   "punish_motif": "positional",
+   "hung": [],
+   "punish": [
+    "O-O",
+    "Nf1"
+   ],
+   "time_trouble": false
   }
  ],
  "missed": [
@@ -14555,6 +14271,34 @@
    "loss": 82.3,
    "opponent": "hosseinmdi",
    "motif": "fork"
+  },
+  {
+   "game_url": "https://www.chess.com/game/live/189160738424",
+   "date": "2026-12-09",
+   "time_class": "rapid",
+   "color": "white",
+   "opening": "French Defense",
+   "fen": "1nkr3r/Qp2q3/p3p3/2ppPpNp/7P/PR4P1/1PP5/2K2R2 w - - 2 30",
+   "played": "Qxc5+",
+   "played_uci": "a7c5",
+   "best": "Nxe6",
+   "best_uci": "g5e6",
+   "pv": [
+    "Nxe6",
+    "c4",
+    "Rb6",
+    "Rd7",
+    "Rxf5",
+    "d4"
+   ],
+   "move_no": 30,
+   "phase": "middlegame",
+   "clock": 384.3,
+   "eval_before": 563,
+   "eval_after": -677,
+   "loss": 81.2,
+   "opponent": "JaMs1686",
+   "motif": "trapped_or_overloaded"
   },
   {
    "game_url": "https://www.chess.com/game/live/186141797172",
@@ -14742,34 +14486,6 @@
    "eval_after": -177,
    "loss": 55.5,
    "opponent": "mashedpotato1122",
-   "motif": "hanging"
-  },
-  {
-   "game_url": "https://www.chess.com/game/live/186112581464",
-   "date": "2026-10-28",
-   "time_class": "rapid",
-   "color": "black",
-   "opening": "Caro Kann Defense",
-   "fen": "r4rk1/pp2npbp/3Bp1pq/3p1n2/3P4/P1P2N1P/1P2BPP1/R2Q1RK1 b - - 18 19",
-   "played": "Rfd8",
-   "played_uci": "f8d8",
-   "best": "Nxd6",
-   "best_uci": "f5d6",
-   "pv": [
-    "Nxd6",
-    "h4",
-    "Rfd8",
-    "g3",
-    "Bf8",
-    "Re1"
-   ],
-   "move_no": 19,
-   "phase": "middlegame",
-   "clock": 521.2,
-   "eval_before": 716,
-   "eval_after": -75,
-   "loss": 50.2,
-   "opponent": "magend",
    "motif": "hanging"
   },
   {
@@ -15074,6 +14790,34 @@
    "eval_after": 32,
    "loss": 37.8,
    "opponent": "striker_js",
+   "motif": "hanging"
+  },
+  {
+   "game_url": "https://www.chess.com/game/live/189163730032",
+   "date": "2026-12-09",
+   "time_class": "rapid",
+   "color": "black",
+   "opening": "Caro Kann Defense",
+   "fen": "3r2k1/pp4Pp/1bp5/8/3PN3/7P/PP4P1/R5K1 b - - 2 27",
+   "played": "Bxd4+",
+   "played_uci": "b6d4",
+   "best": "Rxd4",
+   "best_uci": "d8d4",
+   "pv": [
+    "Rxd4",
+    "Nf2",
+    "Rd2",
+    "Rf1",
+    "Rxb2",
+    "a4"
+   ],
+   "move_no": 27,
+   "phase": "endgame",
+   "clock": 441.7,
+   "eval_before": 522,
+   "eval_after": 0,
+   "loss": 37.2,
+   "opponent": "Hjs1381512682",
    "motif": "hanging"
   },
   {
@@ -15460,6 +15204,34 @@
    "motif": "hanging"
   },
   {
+   "game_url": "https://www.chess.com/game/live/189160738424",
+   "date": "2026-12-09",
+   "time_class": "rapid",
+   "color": "white",
+   "opening": "French Defense",
+   "fen": "2kr1n1r/1pp1qp2/p3b3/3pPpNp/3N3P/P5P1/1PP2Q2/2KR1R2 w - - 6 26",
+   "played": "Ndxe6",
+   "played_uci": "d4e6",
+   "best": "Nxf5",
+   "best_uci": "d4f5",
+   "pv": [
+    "Nxf5",
+    "Bxf5",
+    "Qxf5+",
+    "Ne6",
+    "Qxf7",
+    "Rhe8"
+   ],
+   "move_no": 26,
+   "phase": "middlegame",
+   "clock": 416.9,
+   "eval_before": 292,
+   "eval_after": -1,
+   "loss": 24.6,
+   "opponent": "JaMs1686",
+   "motif": "trapped_or_overloaded"
+  },
+  {
    "game_url": "https://www.chess.com/game/live/189066540616",
    "date": "2026-12-08",
    "time_class": "bullet",
@@ -15568,34 +15340,6 @@
    "motif": "pin"
   },
   {
-   "game_url": "https://www.chess.com/game/live/186108902896",
-   "date": "2026-10-28",
-   "time_class": "rapid",
-   "color": "white",
-   "opening": "Modern Defense",
-   "fen": "4b3/6kp/6p1/bp1Q4/2p5/5P2/5P2/6K1 w - - 4 39",
-   "played": "Qe5+",
-   "played_uci": "d5e5",
-   "best": "Qa8",
-   "best_uci": "d5a8",
-   "pv": [
-    "Qa8",
-    "c3",
-    "Qxa5",
-    "b4",
-    "Qxb4",
-    "c2"
-   ],
-   "move_no": 39,
-   "phase": "endgame",
-   "clock": 330.2,
-   "eval_before": 613,
-   "eval_after": 205,
-   "loss": 22.5,
-   "opponent": "Jodirt_32",
-   "motif": "fork"
-  },
-  {
    "game_url": "https://www.chess.com/game/live/189041075388",
    "date": "2026-12-08",
    "time_class": "bullet",
@@ -15652,32 +15396,28 @@
    "motif": "pin"
   },
   {
-   "game_url": "https://www.chess.com/game/live/186113530674",
-   "date": "2026-10-28",
+   "game_url": "https://www.chess.com/game/live/189222424820",
+   "date": "2026-12-10",
    "time_class": "rapid",
    "color": "white",
-   "opening": "Alapin Sicilian Defense...5.d4 cxd4",
-   "fen": "r1bqk2r/pp2bpp1/n1n1p2p/4p3/1P1P4/P1N2N2/5PPP/RBBQ1RK1 w kq - 0 13",
-   "played": "dxe5",
-   "played_uci": "d4e5",
-   "best": "b5",
-   "best_uci": "b4b5",
+   "opening": "Pirc Defense",
+   "fen": "r3k2r/pp1nbpp1/2ppp2p/q3Pb2/2BP4/P1N2N2/1PPQ1PPP/R3R1K1 w kq - 0 12",
+   "played": "b4",
+   "played_uci": "b2b4",
+   "best": "exd6",
+   "best_uci": "e5d6",
    "pv": [
-    "b5",
-    "Qa5",
-    "Be4",
-    "Nxd4",
-    "bxa6",
-    "Qxc3"
+    "exd6",
+    "Bf6"
    ],
-   "move_no": 13,
-   "phase": "middlegame",
-   "clock": 552.0,
-   "eval_before": 439,
-   "eval_after": 126,
-   "loss": 22.0,
-   "opponent": "Marksman87",
-   "motif": "fork"
+   "move_no": 12,
+   "phase": "opening",
+   "clock": 512.2,
+   "eval_before": 246,
+   "eval_after": -6,
+   "loss": 21.8,
+   "opponent": "Ennovie-Love",
+   "motif": "trapped_or_overloaded"
   },
   {
    "game_url": "https://www.chess.com/game/live/186358663188",
@@ -15702,30 +15442,6 @@
    "loss": 21.3,
    "opponent": "celsonviriato",
    "motif": "hanging"
-  },
-  {
-   "game_url": "https://www.chess.com/game/live/186108902896",
-   "date": "2026-10-28",
-   "time_class": "rapid",
-   "color": "white",
-   "opening": "Modern Defense",
-   "fen": "2rqbrk1/5pbp/p3p1p1/Pp1pPn1P/1P1P4/3B1N2/5PP1/R1BQ1RK1 w - - 1 21",
-   "played": "hxg6",
-   "played_uci": "h5g6",
-   "best": "Bxf5",
-   "best_uci": "d3f5",
-   "pv": [
-    "Bxf5",
-    "gxf5"
-   ],
-   "move_no": 21,
-   "phase": "middlegame",
-   "clock": 452.9,
-   "eval_before": 397,
-   "eval_after": 110,
-   "loss": 21.2,
-   "opponent": "Jodirt_32",
-   "motif": "trapped_or_overloaded"
   },
   {
    "game_url": "https://www.chess.com/game/live/186123801098",
