@@ -41,12 +41,12 @@ jobs:
           python-version: '3.12'
       - run: pip install chess
 
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-          cache: npm
-          cache-dependency-path: chesscoach-toolkit/package-lock.json
-      - run: npm ci
+      # Natives Stockfish: auf den Runnern um ein Vielfaches schneller als die WASM-Variante über Node
+      - name: Stockfish installieren
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q stockfish
+          echo "STOCKFISH_CMD=$(command -v stockfish || echo /usr/games/stockfish)" >> "$GITHUB_ENV"
 
       - name: Partien laden
         run: python -m chesscoach.fetch "$CHESS_USER" --games "$GAMES"
