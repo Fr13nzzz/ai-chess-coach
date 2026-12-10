@@ -41,12 +41,18 @@ jobs:
           python-version: '3.12'
       - run: pip install chess
 
-      # Natives Stockfish: auf den Runnern um ein Vielfaches schneller als die WASM-Variante über Node
+      # Natives Stockfish 19 (offizielles Release): auf den Runnern um ein Vielfaches schneller als WASM über Node
       - name: Stockfish installieren
+        working-directory: ${{ runner.temp }}
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          sudo apt-get update -q
-          sudo apt-get install -y -q stockfish
-          echo "STOCKFISH_CMD=$(command -v stockfish || echo /usr/games/stockfish)" >> "$GITHUB_ENV"
+          gh release download sf_19 -R official-stockfish/Stockfish -p 'stockfish-linux-x86-64-universal.tar.gz'
+          mkdir sf && tar xzf stockfish-linux-x86-64-universal.tar.gz -C sf
+          bin=$(find "$PWD/sf" -type f -name 'stockfish*' -perm -u+x | head -1)
+          test -n "$bin"
+          printf 'uci\nquit\n' | "$bin" | grep '^id name'
+          echo "STOCKFISH_CMD=$bin" >> "$GITHUB_ENV"
 
       - name: Partien laden
         run: python -m chesscoach.fetch "$CHESS_USER" --games "$GAMES"

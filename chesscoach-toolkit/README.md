@@ -39,7 +39,7 @@ Schritt 2 überspringt bereits analysierte Partien, ein erneuter Lauf analysiert
 ## Veröffentlichung auf GitHub Pages
 
 Der Workflow `.github/workflows/dashboard.yml` führt die komplette Pipeline auf GitHub aus
-(mit nativem Stockfish aus den Ubuntu-Paketen) und veröffentlicht `chesscoach-toolkit/dist/` auf GitHub Pages.
+(mit dem nativen Linux-Build von Stockfish 19 aus dem offiziellen Release) und veröffentlicht `chesscoach-toolkit/dist/` auf GitHub Pages.
 
 Er startet
 
