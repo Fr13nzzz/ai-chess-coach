@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Schach-Coaching Fr13ndzz</title>
+<meta name="claude:search" content="Persönlicher Schach-Trainingsbericht aus Stockfish-Analysen eigener Chess.com-Partien. Zeigt Fehlerkurve nach Zugnummer, Schwächen nach Spielphase, Zeitnot, Eröffnungsbilanz und Endspielverwertung, dazu einen Wochen-Trainingsplan und Übungsstellungen aus den eigenen Partien mit aufdeckbarer Lösung. Wirkt wie ein Coach-Notizbuch mit Holzbrett-Farben.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: ein Trainerbericht, nüchtern wie eine gute Zeitungsgrafik, aber persönlich
+   IDEA das Notizbuch eines Schachtrainers: Partieformular, Brettdiagramme, Wochenplan
+   PICTURE die Fehlerkurve: Patzer pro 100 Züge nach Zugnummer, Phasen als Farbbänder
+   COLOUR Ebenholz-Band, weißes Papier, Brettfarben (Ahorn/Nuss), Rot für Patzer, Grün für Lösungen
+   TYPE Archivo 800 für Titel und Zahlen + Inter für Text
+   LAYOUT Laptop: Befund links, Kennzahlen rechts, Kurve breit darunter; Handy: gestapelt */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141210);--ink:light-dark(#1b1714,#efe9e1);--mut:light-dark(#6b625a,#a99f94);--rule:light-dark(#e6e0d8,#2e2924);--panel:light-dark(#f7f4f0,#1d1a17);--eb:light-dark(#231a13,#0b0907);--ebink:#f3ece2;--lt:#f0d9b5;--dk:#b58863;--red:light-dark(#c8372d,#ef6a5f);--org:light-dark(#d9861c,#f0a640);--grn:light-dark(#3f7d3a,#7cc26f);--blu:light-dark(#2f5f9e,#79a8e6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.num{font-family:Archivo,Inter,sans-serif}
+h1{font-size:clamp(30px,4.4vw,50px);line-height:1.05;letter-spacing:-.02em;margin:0 0 14px;font-weight:800;text-wrap:balance;max-width:20ch}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.1;letter-spacing:-.015em;margin:0 0 6px;font-weight:800;text-wrap:balance}
+h3{font-size:18px;margin:0 0 6px;font-weight:700}
+p{margin:0 0 10px;max-width:70ch}
+a{color:inherit;text-underline-offset:3px}
+.band{padding:clamp(28px,4vw,60px) max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.top{background:var(--eb);color:var(--ebink)}
+.top .lede{color:#cfc4b6;font-size:17px}
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:#3a2f26;border:1px solid #3a2f26}
+.kpi{background:var(--eb);padding:14px 16px}
+.kpi .num{font-size:clamp(26px,3.2vw,38px);font-weight:800;line-height:1}
+.kpi .l{font-size:13px;color:#b9ad9e;margin-top:6px}
+.curve{margin-top:28px;background:#1a130e;border:1px solid #3a2f26;padding:14px 14px 6px}
+.curve .cap{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:#cfc4b6;margin-bottom:6px}
+.sw{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.fig{position:relative;min-height:300px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig svg text{font:13px Inter,sans-serif}
+.nav{display:flex;gap:6px 18px;flex-wrap:wrap;font-size:14px;padding:12px max(5vw,16px);border-bottom:1px solid var(--rule);overflow-x:auto}
+.nav a{text-decoration:none;color:var(--mut);white-space:nowrap}.nav a:hover{color:var(--ink)}
+@media(min-width:900px){.nav{position:sticky;top:0;background:var(--bg);z-index:5}}
+.sub{color:var(--mut);margin-bottom:22px}
+.weak{display:grid;gap:18px}
+.wk{display:grid;grid-template-columns:44px minmax(0,1fr) minmax(0,260px);gap:18px;padding:20px 0;border-top:1px solid var(--rule)}
+.wk .rank{font:800 34px/1 Archivo,sans-serif;color:var(--dk)}
+.ev{display:flex;flex-wrap:wrap;gap:8px 22px;margin:8px 0 10px}
+.ev b{font:800 22px/1 Archivo,sans-serif;display:block}
+.ev span{font-size:13px;color:var(--mut)}
+.fix{background:var(--panel);border-left:3px solid var(--grn);padding:10px 12px;font-size:15px}
+.plan{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.day{background:var(--panel);border:1px solid var(--rule);padding:14px;border-radius:6px;display:flex;flex-direction:column}
+.day .d{font:700 13px Inter;color:var(--mut)}
+.day h3{margin:2px 0 8px}
+.day ul{margin:0;padding-left:18px;font-size:15px}.day li{margin-bottom:6px}
+.day .mins{margin-top:auto;padding-top:8px;font-size:13px;color:var(--mut)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.chip{font:500 14px Inter;border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:99px;padding:9px 14px;cursor:pointer;min-height:40px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip:focus-visible,.btn:focus-visible{outline:3px solid var(--blu);outline-offset:2px}
+.pos{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:20px}
+.card{border:1px solid var(--rule);border-radius:6px;padding:12px;display:flex;flex-direction:column;gap:8px}
+.card .meta{font-size:13px;color:var(--mut)}
+.bd{width:100%;aspect-ratio:1;display:block;border-radius:3px}
+.tag{display:inline-block;font:600 12px Inter;padding:2px 8px;border-radius:99px;background:var(--panel);border:1px solid var(--rule)}
+.tag.r{color:var(--red)}.tag.g{color:var(--grn)}
+.btn{font:600 14px Inter;min-height:44px;border-radius:6px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer;padding:0 14px}
+.sol{font-size:14px}.sol[hidden]{display:none}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,48px)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{font-weight:600;text-align:left;color:var(--mut);border-bottom:1px solid var(--ink);padding:6px 8px}
+td{border-bottom:1px solid var(--rule);padding:7px 8px;vertical-align:top}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.scroll{overflow-x:auto}
+.bar{height:10px;background:var(--rule);border-radius:2px;overflow:hidden;min-width:60px}.bar i{display:block;height:100%}
+.rows .r{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 5.5em;gap:10px;align-items:center;padding:6px 0;font-size:14px}
+.rows .r .v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rows .r .bar{height:14px}
+.stat{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:14px;margin:12px 0 18px}
+.stat div b{font:800 28px/1 Archivo,sans-serif;display:block}.stat div span{font-size:13px;color:var(--mut)}
+.small{font-size:13px;color:var(--mut)}
+pre{background:var(--panel);border:1px solid var(--rule);padding:12px;border-radius:6px;font-size:13px;overflow-x:auto}
+code{overflow-wrap:anywhere}
+html{scroll-padding-top:60px}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.wk{grid-template-columns:34px minmax(0,1fr)}.wk .ex{grid-column:2}.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.rows .r{grid-template-columns:minmax(0,8em) minmax(0,1fr) 4.5em}}
+@media(prefers-reduced-motion:no-preference){.curve path.area{transition:opacity .4s}}
+</style>
+</head>
+<body>
+<header class="band top">
+ <div class="in">
+  <div class="hero">
+   <div>
+    <h1 id="headline">Schach-Coaching</h1>
+    <p class="lede" id="lede"></p>
+   </div>
+   <div class="kpis" id="kpis"></div>
+  </div>
+  <div class="curve" id="curve">
+   <div class="cap"><span><b>Fehlerkurve:</b> Patzer und Fehler pro 100 eigene Züge, nach Zugnummer</span><span><i class="sw" style="background:#ef6a5f"></i>Patzer</span><span><i class="sw" style="background:#f0a640"></i>Fehler</span><span><i class="sw" style="background:#5a4a3c"></i>Phase: Eröffnung · Mittelspiel · Endspiel</span></div>
+   <div class="fig" id="curvefig"><svg id="curvesvg" role="img" aria-label="Fehlerkurve"></svg></div>
+  </div>
+ </div>
+</header>
+<nav class="nav scroll" aria-label="Abschnitte">
+ <a href="#schwaechen">Schwächen</a><a href="#plan">Wochenplan</a><a href="#stellungen">Übungsstellungen</a><a href="#phasen">Phasen &amp; Taktik</a><a href="#zeit">Zeit</a><a href="#eroeffnungen">Eröffnungen</a><a href="#endspiel">Endspiel</a><a href="#methode">Methode</a>
+</nav>
+
+<section class="band" id="schwaechen"><div class="in">
+ <h2>Die wichtigsten Baustellen</h2>
+ <p class="sub">Nach Wirkung sortiert: wie viele Punkte dich das Muster in den analysierten Partien gekostet hat.</p>
+ <div class="weak" id="weak"></div>
+</div></section>
+
+<section class="band" id="plan" style="background:var(--panel)"><div class="in">
+ <h2>Dein Trainingsplan für eine Woche</h2>
+ <p class="sub" id="plansub"></p>
+ <div class="plan" id="days"></div>
+</div></section>
+
+<section class="band" id="stellungen"><div class="in">
+ <h2>Übungsstellungen aus deinen eigenen Partien</h2>
+ <p class="sub">Erst selbst rechnen, dann aufdecken. Roter Pfeil: dein Zug. Grüner Pfeil: der beste Zug laut Stockfish.</p>
+ <div class="chips" id="chips" role="group" aria-label="Filter"></div>
+ <div class="pos" id="pos"></div>
+</div></section>
+
+<section class="band" id="phasen" style="border-top:1px solid var(--rule)"><div class="in two">
+ <div><h2 id="phaseh">Wo die Fehler passieren</h2><p class="sub">Patzer pro 100 eigene Züge je Spielphase, mit durchschnittlicher Zug-Genauigkeit.</p><div class="rows" id="phaserows"></div></div>
+ <div><h2 id="motifh">Welche Taktik dir entgeht</h2><p class="sub">Motiv des besten Zuges in Stellungen, in denen du klaren Vorteil verpasst hast, und wie Gegner deine Patzer bestraft haben.</p><div class="rows" id="motifrows"></div></div>
+</div></section>
+
+<section class="band" id="zeit" style="background:var(--panel)"><div class="in two">
+ <div><h2 id="timeh">Zeit</h2><div class="stat" id="timestat"></div><p id="timetext"></p></div>
+ <div><h3>Ergebnis nach Zeitkontrolle</h3><div class="scroll"><table id="tctab"></table></div>
+ <h3 style="margin-top:22px">Bedenkzeit pro Zug in Rapid (Sekunden)</h3><div class="rows" id="spentrows"></div></div>
+</div></section>
+
+<section class="band" id="eroeffnungen"><div class="in">
+ <h2 id="openh">Eröffnungen</h2>
+ <p class="sub">Ergebnis und Stockfish-Bewertung nach 10 Zügen aus deiner Sicht (positiv = du stehst besser). Nur Eröffnungen mit mindestens 3 Partien.</p>
+ <div class="two"><div><h3>Mit Weiß</h3><div class="scroll"><table id="opw"></table></div></div><div><h3>Mit Schwarz</h3><div class="scroll"><table id="opb"></table></div></div></div>
+</div></section>
+
+<section class="band" id="endspiel" style="background:var(--panel)"><div class="in two">
+ <div><h2 id="endh">Endspiel und Verwertung</h2><div class="stat" id="endstat"></div><p id="endtext"></p></div>
+ <div><h3>Wertungszahl im Zeitraum</h3><div class="fig" style="min-height:240px"><svg id="ratingsvg" role="img" aria-label="Wertungsverlauf"></svg></div><p class="small" id="ratingcap"></p></div>
+</div></section>
+
+<section class="band" id="methode"><div class="in">
+ <h2>Wie das entstanden ist</h2>
+ <p id="method"></p>
+ <pre><code>python -m chesscoach.fetch fr13ndzz --games 150
+python -m chesscoach.analyze --nodes 150000 --workers 4
+python -m chesscoach.patterns fr13ndzz
+python -m chesscoach.coach
+python -m chesscoach.dashboard</code></pre>
+ <p class="small">Klassifizierung wie bei Lichess: Verlust an Gewinnwahrscheinlichkeit ab 10 Prozentpunkten Ungenauigkeit, ab 20 Fehler, ab 30 Patzer. Taktikmotive werden heuristisch erkannt und können im Einzelfall danebenliegen.</p>
+</div></section>
+
+<script>
+{
+const R = /*__DATA__*/null;
+const S = R.summary, $ = id => document.getElementById(id);
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pct = (a, b) => b ? Math.round(100 * a / b) : 0;
+const fmt = (x, d = 1) => x == null ? '–' : Number(x).toLocaleString('de-DE', {minimumFractionDigits: d, maximumFractionDigits: d});
+const ML = R.motif_labels, PH = {opening: 'Eröffnung', middlegame: 'Mittelspiel', endgame: 'Endspiel'};
+const TC = {rapid: 'Rapid', bullet: 'Bullet', blitz: 'Blitz', daily: 'Täglich'};
+const C = R.coach;
+
+/* ---------- Kopf ---------- */
+$('headline').textContent = C.headline;
+$('lede').textContent = C.lede;
+$('kpis').innerHTML = C.kpis.map(k => `<div class="kpi"><div class="num">${esc(k.value)}</div><div class="l">${esc(k.label)}</div></div>`).join('');
+
+/* ---------- Fehlerkurve ---------- */
+const cs = $('curvesvg');
+const drawCurve = () => {
+  const W = cs.clientWidth, H = cs.clientHeight, m = {l: 34, r: 12, t: 14, b: 50};
+  const D = S.errors_by_move, n = D.length, iw = W - m.l - m.r, ih = H - m.t - m.b;
+  const max = Math.ceil(Math.max(...D.map(d => d.blunders_per_100 + d.mistakes_per_100)) / 5) * 5 || 5;
+  const bw = iw / n, y = v => m.t + ih - ih * v / max;
+  let g = '';
+  for (let v = 0; v <= max; v += max > 20 ? 10 : 5) g += `<line x1="${m.l}" x2="${W - m.r}" y1="${y(v)}" y2="${y(v)}" stroke="#3a2f26"/><text x="${m.l - 6}" y="${y(v) + 4}" text-anchor="end" fill="#b9ad9e">${v}</text>`;
+  D.forEach((d, i) => {
+    const x = m.l + i * bw + bw * .14, w = bw * .72, b = d.blunders_per_100, mi = d.mistakes_per_100;
+    g += `<rect x="${x}" y="${y(b)}" width="${w}" height="${y(0) - y(b)}" fill="#ef6a5f"><title>Züge ${d.from}–${d.to ?? '+'}: ${fmt(b)} Patzer, ${fmt(mi)} Fehler pro 100 Züge (${d.moves} Züge)</title></rect>`;
+    g += `<rect x="${x}" y="${y(b + mi)}" width="${w}" height="${y(b) - y(b + mi)}" fill="#f0a640"><title>Züge ${d.from}–${d.to ?? '+'}: ${fmt(mi)} Fehler pro 100 Züge</title></rect>`;
+    const show = W >= 520 || i % 2 === 0;
+    if (show) g += `<text x="${x + w / 2}" y="${H - m.b + 16}" text-anchor="middle" fill="#cfc4b6">${d.from}${d.to ? '' : '+'}</text>`;
+    // Phasenband: Anteil Eröffnung/Mittelspiel/Endspiel in diesem Zugbereich
+    const tot = d.phase_mix.opening + d.phase_mix.middlegame + d.phase_mix.endgame;
+    let xx = m.l + i * bw;
+    [['opening', '#f0d9b5'], ['middlegame', '#b58863'], ['endgame', '#6e4c33']].forEach(([k, c]) => {
+      const ww = bw * d.phase_mix[k] / tot; if (ww > 0) g += `<rect x="${xx}" y="${H - m.b + 24}" width="${ww}" height="8" fill="${c}"/>`; xx += ww; });
+  });
+  g += `<text x="${m.l}" y="${H - 4}" fill="#b9ad9e">${W < 520 ? 'Zugnummer · Band: Phase' : 'Zugnummer · Band darunter: Eröffnung (hell), Mittelspiel, Endspiel (dunkel)'}</text>`;
+  cs.innerHTML = g;
+};
+const roC = new ResizeObserver(drawCurve); roC.observe(cs);
+
+/* ---------- Brett ---------- */
+const GL = {k: '♚', q: '♛', r: '♜', b: '♝', n: '♞', p: '♟'};
+const sq = (s, flip) => { const f = s.charCodeAt(0) - 97, r = +s[1] - 1; return flip ? [7 - f, r] : [f, 7 - r]; };
+function board(fen, flip, arrows) {
+  const rows = fen.split(' ')[0].split('/');
+  let s = '<svg class="bd" viewBox="0 0 8 8" role="img" aria-label="Brettstellung"><defs>' +
+    ['r', 'g'].map(c => `<marker id="ah${c}" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="2.6" markerHeight="2.6" orient="auto"><path d="M0 0L10 5L0 10z" fill="${c === 'r' ? '#d23b2f' : '#2f8a3a'}"/></marker>`).join('') + '</defs>';
+  for (let r = 0; r < 8; r++) for (let f = 0; f < 8; f++) s += `<rect x="${f}" y="${r}" width="1" height="1" fill="${(r + f) % 2 ? '#b58863' : '#f0d9b5'}"/>`;
+  rows.forEach((row, ri) => { let fi = 0; for (const ch of row) {
+    if (/\d/.test(ch)) { fi += +ch; continue; }
+    const white = ch === ch.toUpperCase(), x = flip ? 7 - fi : fi, y = flip ? 7 - ri : ri;
+    s += `<text x="${x + .5}" y="${y + .8}" text-anchor="middle" font-size=".86" style="font-family:'DejaVu Sans','Segoe UI Symbol','Noto Sans Symbols 2',serif" fill="${white ? '#fff' : '#1b1714'}" stroke="${white ? '#1b1714' : '#1b1714'}" stroke-width="${white ? .035 : 0}">${GL[ch.toLowerCase()]}&#xFE0E;</text>`;
+    fi++; } });
+  for (let i = 0; i < 8; i++) {
+    const file = 'abcdefgh'[flip ? 7 - i : i], rank = flip ? i + 1 : 8 - i;
+    s += `<text x="${i + .04}" y="7.96" font-size=".2" font-family="Inter,sans-serif" fill="${i % 2 ? '#f0d9b5' : '#b58863'}">${file}</text><text x="7.82" y="${i + .22}" font-size=".2" font-family="Inter,sans-serif" fill="${i % 2 ? '#f0d9b5' : '#b58863'}">${rank}</text>`;
+  }
+  (arrows || []).forEach(a => { if (!a.uci) return; const [x1, y1] = sq(a.uci.slice(0, 2), flip), [x2, y2] = sq(a.uci.slice(2, 4), flip);
+    const dx = x2 - x1, dy = y2 - y1, L = Math.hypot(dx, dy), k = (L - .32) / L;
+    s += `<line class="${a.cls || ''}" x1="${x1 + .5}" y1="${y1 + .5}" x2="${x1 + .5 + dx * k}" y2="${y1 + .5 + dy * k}" stroke="${a.c === 'g' ? '#2f8a3a' : '#d23b2f'}" stroke-width=".16" stroke-linecap="round" opacity=".85" marker-end="url(#ah${a.c})"/>`; });
+  return s + '</svg>';
+}
+const dd = iso => { const [y, m, d] = String(iso).split('-'); return `${+d}.${+m}.${y}`; };
+const ev = cp => Math.abs(cp) >= 9000 ? (cp > 0 ? '+M' : '−M') + (10000 - Math.abs(cp)) : (cp > 0 ? '+' : cp < 0 ? '−' : '±') + fmt(Math.abs(cp) / 100, 1);
+
+/* ---------- Schwächen ---------- */
+$('weak').innerHTML = C.weaknesses.map((w, i) => `<article class="wk" id="w${i + 1}">
+  <div class="rank">${i + 1}</div>
+  <div><h3>${esc(w.title)}</h3><p>${esc(w.why)}</p>
+   <div class="ev">${w.evidence.map(e => `<div><b>${esc(e.value)}</b><span>${esc(e.label)}</span></div>`).join('')}</div>
+   <div class="fix"><b>So trainierst du das:</b> ${esc(w.fix)}</div></div>
+  <div class="ex">${w.example ? board(w.example.fen, w.example.color === 'black', [{uci: w.example.played_uci, c: 'r'}, {uci: w.example.best_uci, c: 'g'}]) +
+   `<p class="small" style="margin-top:6px">${esc(w.example.caption)} <a href="${esc(w.example.game_url)}" target="_blank" rel="noopener">Partie ansehen</a></p>` : ''}</div>
+ </article>`).join('');
+
+/* ---------- Wochenplan ---------- */
+$('plansub').textContent = C.plan_intro;
+$('days').innerHTML = C.plan.map(d => `<div class="day"><div class="d">${esc(d.day)}</div><h3>${esc(d.focus)}</h3><ul>${d.tasks.map(t =>
+  `<li>${t.link && /^https:\/\//.test(t.link) ? `<a href="${esc(t.link)}" target="_blank" rel="noopener">${esc(t.text)}</a>` : esc(t.text)}${t.min ? ` <span class="small">(${t.min} Min.)</span>` : ''}</li>`).join('')}</ul>
+  <div class="mins">${d.tasks.reduce((a, t) => a + (t.min || 0), 0)} Minuten</div></div>`).join('');
+
+/* ---------- Übungsstellungen ---------- */
+const P = C.positions;
+const cats = ['Alle', ...new Set(P.map(p => p.category))];
+let cur = 'Alle';
+const drawPos = () => {
+  $('chips').innerHTML = cats.map(c => `<button class="chip" aria-pressed="${c === cur}" data-c="${esc(c)}">${esc(c)} <span class="small">${c === 'Alle' ? P.length : P.filter(p => p.category === c).length}</span></button>`).join('');
+  $('pos').innerHTML = P.map((p, i) => ({p, i})).filter(o => cur === 'Alle' || o.p.category === cur).map(({p, i}) => `<div class="card">
+   <div class="meta">${esc(dd(p.date))} · ${esc(TC[p.time_class] || p.time_class)} · ${p.color === 'white' ? 'Weiß' : 'Schwarz'} gegen ${esc(p.opponent)} · Zug ${p.move_no}</div>
+   <div id="b${i}">${board(p.fen, p.color === 'black', [])}</div>
+   <div><span class="tag">${esc(p.category)}</span>${p.category === PH[p.phase] ? '' : ` <span class="tag">${esc(PH[p.phase])}</span>`}</div>
+   <div><b>${p.color === 'white' ? 'Weiß' : 'Schwarz'} am Zug.</b> ${esc(p.question)}</div>
+   <button class="btn" data-i="${i}" aria-expanded="false">Lösung zeigen</button>
+   <div class="sol" id="s${i}" hidden>Gespielt: <b style="color:var(--red)">${esc(p.played)}</b> (${ev(p.eval_before)} → ${ev(p.eval_after)}). Besser: <b style="color:var(--grn)">${esc(p.best)}</b>, Folge: ${esc(p.pv.join(' '))}. ${esc(p.note || '')} <a href="${esc(p.game_url)}" target="_blank" rel="noopener">Partie</a></div>
+  </div>`).join('');
+};
+$('chips').addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return; cur = b.dataset.c; drawPos(); });
+$('pos').addEventListener('click', e => { const b = e.target.closest('.btn'); if (!b) return; const i = +b.dataset.i, p = P[i], s = $('s' + i), open = s.hidden;
+  s.hidden = !open; b.textContent = open ? 'Lösung verbergen' : 'Lösung zeigen'; b.setAttribute('aria-expanded', open);
+  $('b' + i).innerHTML = board(p.fen, p.color === 'black', open ? [{uci: p.played_uci, c: 'r'}, {uci: p.best_uci, c: 'g'}] : []); });
+drawPos();
+
+/* ---------- Phasen & Motive ---------- */
+const rows = (items, max, color) => items.map(it => `<div class="r"><div>${esc(it.label)}</div><div class="bar"><i style="width:${Math.max(2, 100 * it.v / max)}%;background:${it.color || color}"></i></div><div class="v">${esc(it.txt)}</div></div>`).join('');
+const ph = ['opening', 'middlegame', 'endgame'].map(k => ({label: PH[k], v: S.by_phase[k].blunders_per_100, txt: fmt(S.by_phase[k].blunders_per_100), sub: S.by_phase[k]}));
+$('phaserows').innerHTML = rows(ph, Math.max(...ph.map(p => p.v)), 'var(--red)') +
+  `<p class="small" style="margin-top:10px">${['opening', 'middlegame', 'endgame'].map(k => `${PH[k]}: ${S.by_phase[k].moves} Züge, Genauigkeit ${fmt(S.by_phase[k].accuracy)} %`).join(' · ')}</p>`;
+const mm = S.missed_motifs.map(([k, v]) => ({label: ML[k] || k, v, txt: v + '×'}));
+const pm = S.punish_motifs.filter(([k]) => k !== 'positional').map(([k, v]) => ({label: ML[k] || k, v, txt: v + '×'}));
+$('motifrows').innerHTML = '<h3>Verpasste Chancen</h3>' + rows(mm, Math.max(1, ...mm.map(m => m.v)), 'var(--grn)') +
+  '<h3 style="margin-top:16px">So wurden deine Patzer bestraft</h3>' + rows(pm, Math.max(1, ...pm.map(m => m.v)), 'var(--red)');
+$('motifh').textContent = C.motif_heading;
+$('phaseh').textContent = C.phase_heading;
+
+/* ---------- Zeit ---------- */
+const T = S.time_trouble;
+$('timeh').textContent = C.time_heading;
+$('timestat').innerHTML = [[fmt(T.blunder_rate_trouble) + ' %', 'Patzerquote in Zeitnot'], [fmt(T.blunder_rate_normal) + ' %', 'Patzerquote sonst'], [T.losses_on_time, 'Niederlagen auf Zeit'],
+  [fmt(S.rapid_avg_spent_on_errors) + ' s', 'Bedenkzeit vor Fehlern (Rapid)']].map(([b, s]) => `<div><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+$('timetext').textContent = C.time_text;
+$('tctab').innerHTML = '<thead><tr><th>Modus</th><th class="n">Partien</th><th class="n">S/R/N</th><th class="n">Punkte</th><th class="n">Genauigkeit</th></tr></thead><tbody>' +
+  Object.entries(S.by_time_class).filter(([, v]) => v.n >= 2).map(([k, v]) => `<tr><td>${esc(TC[k] || k)}</td><td class="n">${v.n}</td><td class="n">${v.w}/${v.d}/${v.l}</td><td class="n">${fmt(v.score, 0)} %</td><td class="n">${fmt(v.accuracy)} %</td></tr>`).join('') + '</tbody>';
+const sp = S.rapid_time_per_move;
+$('spentrows').innerHTML = rows(sp.map(s => ({label: 'Züge ' + s.moves, v: s.avg_sec, txt: fmt(s.avg_sec) + ' s'})), Math.max(...sp.map(s => s.avg_sec)), 'var(--blu)');
+
+/* ---------- Eröffnungen ---------- */
+const opTab = color => {
+  const ops = S.openings.filter(o => o.color === color && o.n >= 3);
+  return '<thead><tr><th>Eröffnung</th><th class="n">Partien</th><th class="n">Punkte</th><th class="n">Zug 10</th></tr></thead><tbody>' +
+    ops.map(o => `<tr><td>${esc(o.opening)}</td><td class="n">${o.n}</td><td class="n" style="color:${o.score >= 55 ? 'var(--grn)' : o.score < 45 ? 'var(--red)' : 'inherit'}">${fmt(o.score, 0)} %</td><td class="n">${o.avg_eval_move10 == null ? '–' : ev(Math.round(o.avg_eval_move10))}</td></tr>`).join('') + '</tbody>';
+};
+$('opw').innerHTML = opTab('white'); $('opb').innerHTML = opTab('black');
+$('openh').textContent = C.opening_heading;
+
+/* ---------- Endspiel ---------- */
+const E = S.endgames;
+$('endh').textContent = C.endgame_heading;
+$('endstat').innerHTML = [[E.n, 'Partien mit Endspiel'], [fmt(E.winning_entries.score, 0) + ' %', `Punkte aus Gewinnstellung (${E.winning_entries.n})`], [fmt(E.equal_entries.score, 0) + ' %', `Punkte aus Ausgleich (${E.equal_entries.n})`],
+  [S.thrown_wins.count, 'Gewinnstellungen nicht gewonnen']].map(([b, s]) => `<div><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+$('endtext').textContent = C.endgame_text;
+
+/* ---------- Wertung ---------- */
+const rs = $('ratingsvg');
+const drawRating = () => {
+  const W = rs.clientWidth, H = rs.clientHeight, m = {l: 44, r: 96, t: 12, b: 26};
+  const series = [['rapid', 'var(--ink)'], ['bullet', 'var(--dk)']].map(([tc, c]) => [tc, c, R.games.filter(g => g.time_class === tc).sort((a, b) => a.end_time - b.end_time)]).filter(x => x[2].length >= 2);
+  if (!series.length) return;
+  const all = series.flatMap(x => x[2]), t0 = Math.min(...all.map(g => g.end_time)), t1 = Math.max(...all.map(g => g.end_time));
+  const x = t => m.l + (W - m.l - m.r) * (t - t0) / Math.max(1, t1 - t0), ph = (H - m.t - m.b) / series.length;
+  let s = '';
+  series.forEach(([tc, c, g], k) => {
+    const lo = Math.floor(Math.min(...g.map(p => p.rating)) / 50) * 50, hi = Math.ceil(Math.max(...g.map(p => p.rating)) / 50) * 50 || lo + 50;
+    const top = m.t + k * ph, y = v => top + 8 + (ph - 24) * (1 - (v - lo) / Math.max(1, hi - lo));
+    [lo, hi].forEach(v => s += `<line x1="${m.l}" x2="${W - m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--rule)"/><text x="${m.l - 6}" y="${y(v) + 4}" text-anchor="end" fill="var(--mut)">${v}</text>`);
+    s += `<path d="${g.map((p, i) => (i ? 'L' : 'M') + x(p.end_time).toFixed(1) + ' ' + y(p.rating).toFixed(1)).join('')}" fill="none" stroke="${c}" stroke-width="2"/>`;
+    const L = g[g.length - 1]; s += `<text x="${x(L.end_time) + 6}" y="${y(L.rating) + 4}" fill="${c}" font-weight="600">${TC[tc]} ${L.rating}</text>`;
+  });
+  const d = t => new Date(t * 1000).toLocaleDateString('de-DE', {day: 'numeric', month: 'short'});
+  s += `<text x="${m.l}" y="${H - 6}" fill="var(--mut)">${d(t0)}</text><text x="${W - m.r}" y="${H - 6}" text-anchor="end" fill="var(--mut)">${d(t1)}</text>`;
+  rs.innerHTML = s;
+};
+const roR = new ResizeObserver(drawRating); roR.observe(rs);
+$('ratingcap').textContent = C.rating_caption;
+$('method').textContent = C.method;
+}
+</script>
+</body>
+</html>
