@@ -1,9 +1,4 @@
 ../.idea/
 node_modules/
 __pycache__/
-data/analysis/
 /data/analyze.log
-/data/coach.json
-/data/games.json
-/data/report.json
-/dist/index.html

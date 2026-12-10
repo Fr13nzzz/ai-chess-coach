@@ -36,6 +36,25 @@ Schritt 2 überspringt bereits analysierte Partien, ein erneuter Lauf analysiert
 - `dashboard.py` + `templates/dashboard.html` – eigenständige HTML-Seite; Texte lassen sich über
   `data/coach_overrides.json` überschreiben.
 
+## Veröffentlichung auf GitHub Pages
+
+Der Workflow `.github/workflows/dashboard.yml` führt die komplette Pipeline auf GitHub aus
+(Stockfish als WASM über Node, wie lokal) und veröffentlicht `chesscoach-toolkit/dist/` auf GitHub Pages.
+
+Er startet
+
+- **per Knopfdruck:** *Actions → Dashboard aktualisieren → Run workflow* (optional mit anderer Partienzahl),
+- **automatisch jeden Montag** um 05:00 UTC,
+- bei einem Push, der Code, Template oder `data/coach_overrides.json` ändert.
+
+Der Analyse-Cache (`data/analysis/`) und die erzeugten Dateien werden vom Workflow zurück ins Repository
+committet, sodass jeder Lauf nur neue Partien analysiert. Vor lokalen Läufen deshalb erst `git pull`.
+
+Einmalig einrichten: im Repository unter *Settings → Pages → Build and deployment* als *Source*
+„GitHub Actions" wählen. Der Spielername steht als `CHESS_USER` im Workflow.
+
+Die Seite ist danach unter `https://<github-user>.github.io/<repo>/` öffentlich erreichbar.
+
 ## Ideen für den Ausbau
 
 - Lichess-API als zweite Quelle, Vergleich über Zeit (Snapshots je Monat)

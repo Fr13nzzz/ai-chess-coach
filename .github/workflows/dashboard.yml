@@ -1,0 +1,90 @@
+name: Dashboard aktualisieren
+
+on:
+  workflow_dispatch:
+    inputs:
+      games:
+        description: Anzahl der neuesten Partien
+        default: '150'
+  schedule:
+    - cron: '0 5 * * 1'   # montags 05:00 UTC
+  push:
+    branches: [main]
+    paths:
+      - 'chesscoach-toolkit/chesscoach/**'
+      - 'chesscoach-toolkit/templates/**'
+      - 'chesscoach-toolkit/data/coach_overrides.json'
+      - '.github/workflows/dashboard.yml'
+
+concurrency:
+  group: dashboard
+  cancel-in-progress: false
+
+env:
+  CHESS_USER: fr13ndzz
+  GAMES: ${{ inputs.games || '150' }}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    permissions:
+      contents: write
+    defaults:
+      run:
+        working-directory: chesscoach-toolkit
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install chess
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: chesscoach-toolkit/package-lock.json
+      - run: npm ci
+
+      - name: Partien laden
+        run: python -m chesscoach.fetch "$CHESS_USER" --games "$GAMES"
+      - name: Engine-Analyse (nur neue Partien)
+        run: python -m chesscoach.analyze --nodes 150000 --workers "$(nproc)"
+      - name: Muster, Coaching, Dashboard
+        run: |
+          python -m chesscoach.patterns "$CHESS_USER"
+          python -m chesscoach.coach
+          python -m chesscoach.dashboard
+
+      - name: Ergebnisse committen
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data dist
+          if git diff --cached --quiet; then
+            echo "Keine Änderungen."
+          else
+            git commit -m "Dashboard aktualisiert ($(date -u +%Y-%m-%d))"
+            git pull --rebase
+            git push
+          fi
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: chesscoach-toolkit/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@v5
+      - id: deployment
+        uses: actions/deploy-pages@v4
