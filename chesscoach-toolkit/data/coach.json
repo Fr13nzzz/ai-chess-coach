@@ -1,18 +1,18 @@
 {
- "headline": "73 % deiner verlorenen Punkte kosten hängende Figuren und übersehene Drohungen",
- "lede": "149 Partien vom 28.10.2026 bis 10.12.2026, jeder Zug mit Stockfish 19 bewertet. In 106 Partien standest du klar auf Gewinn. Was fehlt, ist kein Eröffnungswissen, sondern ein Sicherheitscheck vor jedem Zug und die Ruhe, deine Bedenkzeit dafür zu nutzen.",
+ "headline": "67 % deiner verlorenen Punkte kosten hängende Figuren und übersehene Drohungen",
+ "lede": "150 Partien vom 16.11.2026 bis 14.12.2026, jeder Zug mit Stockfish 19 bewertet. In 101 Partien standest du klar auf Gewinn. Was fehlt, ist kein Eröffnungswissen, sondern ein Sicherheitscheck vor jedem Zug und die Ruhe, deine Bedenkzeit dafür zu nutzen.",
  "kpis": [
   {
-   "value": "56 %",
-   "label": "Punkte (79 S, 8 R, 62 N)"
+   "value": "54 %",
+   "label": "Punkte (78 S, 6 R, 66 N)"
   },
   {
-   "value": "1,1",
+   "value": "1,0",
    "label": "Patzer pro Partie"
   },
   {
-   "value": "89,4 %",
-   "label": "Genauigkeit Rapid · Wertung 1790"
+   "value": "89,7 %",
+   "label": "Genauigkeit Rapid · Wertung 1783"
   },
   {
    "value": "89,2 %",
@@ -22,12 +22,12 @@
  "weaknesses": [
   {
    "key": "blunder_check",
-   "cost": 48.0,
+   "cost": 46.5,
    "title": "Figuren hängen lassen und gegnerische Drohungen übersehen",
-   "why": "In 48 von 66 verlorenen Punkten war der entscheidende Fehler, dass eine Figur ungedeckt stand oder du eine einfache Taktik des Gegners nicht gesehen hast. Das ist die häufigste Ursache, und zugleich die am leichtesten abstellbare.",
+   "why": "In 46.5 von 69 verlorenen Punkten war der entscheidende Fehler, dass eine Figur ungedeckt stand oder du eine einfache Taktik des Gegners nicht gesehen hast. Das ist die häufigste Ursache, und zugleich die am leichtesten abstellbare.",
    "evidence": [
     {
-     "value": "1,1",
+     "value": "1,0",
      "label": "Patzer pro Partie"
     },
     {
@@ -35,7 +35,7 @@
      "label": "Patzer mit hängender Figur"
     },
     {
-     "value": "73 %",
+     "value": "67 %",
      "label": "der verlorenen Punkte"
     }
    ],
@@ -51,49 +51,49 @@
   },
   {
    "key": "endgame",
-   "cost": 28.75,
+   "cost": 24.25,
    "title": "Gewonnene Stellungen wieder hergeben",
-   "why": "In 106 von 149 Partien standest du irgendwann klar auf Gewinn (über 85 % Gewinnchance), 33 davon hast du trotzdem nicht gewonnen, 31 sogar verloren. Nach 10 Zügen stehst du mit Weiß im Schnitt +1,7 Bauern besser, holst mit Weiß aber nur 54 % der Punkte. Aus Endspielen mit Gewinnstellung holst du 69 % der Punkte.",
+   "why": "In 101 von 150 Partien standest du irgendwann klar auf Gewinn (über 85 % Gewinnchance), 28 davon hast du trotzdem nicht gewonnen, 27 sogar verloren. Nach 10 Zügen stehst du mit Weiß im Schnitt +1,8 Bauern besser, holst mit Weiß aber nur 49 % der Punkte. Aus Endspielen mit Gewinnstellung holst du 75 % der Punkte.",
    "evidence": [
     {
-     "value": "33/106",
+     "value": "28/101",
      "label": "Gewinnstellungen verschenkt"
     },
     {
-     "value": "+1,7",
+     "value": "+1,8",
      "label": "Stellung nach Zug 10 mit Weiß"
     },
     {
-     "value": "2",
+     "value": "1",
      "label": "Patt aus Gewinnstellung"
     }
    ],
    "fix": "Wenn du klar besser stehst, umschalten auf Sicherheit: zuerst fragen, was der Gegner noch drohen kann, Figuren tauschen statt Bauern jagen, König in Sicherheit, im Endspiel König aktivieren und Freibauern laufen lassen. Die Grundmattführungen und Patt-Fallen einmal sauber lernen.",
    "example": {
-    "fen": "2krr3/p1p1qpp1/2p5/1p2P2p/3PN3/4P2P/bPPQ2P1/2KR3R w - - 0 17",
-    "played_uci": "b2b3",
-    "best_uci": "d2a5",
-    "game_url": "https://www.chess.com/game/live/186249713724",
-    "color": "white",
-    "caption": "Zug 17: gespielt b3 (rot), besser Qa5 (grün)."
+    "fen": "3r3k/p3b2p/8/3Q2q1/4p1B1/2N2pPK/PPP2P2/R4R2 b - - 0 28",
+    "played_uci": "g5d5",
+    "best_uci": "d8d5",
+    "game_url": "https://www.chess.com/game/live/189041554866",
+    "color": "black",
+    "caption": "Zug 28: gespielt Qxd5 (rot), besser Rxd5 (grün)."
    }
   },
   {
    "key": "time",
    "cost": 18.0,
    "title": "Rapid wie Blitz gespielt: die Bedenkzeit bleibt liegen",
-   "why": "In deinen 10-Minuten-Partien hast du am Ende im Schnitt noch 5:39 auf der Uhr, also über die Hälfte der Zeit nicht genutzt. Von 49 nicht gewonnenen Rapid-Partien endeten 27 mit mehr als 5 Minuten Restzeit. Im Schnitt nimmst du dir 6,9 s pro Zug, 62 deiner 179 Rapid-Fehler kamen nach weniger als 5 Sekunden.",
+   "why": "In deinen 10-Minuten-Partien hast du am Ende im Schnitt noch 5:23 auf der Uhr, also über die Hälfte der Zeit nicht genutzt. Von 51 nicht gewonnenen Rapid-Partien endeten 27 mit mehr als 5 Minuten Restzeit. Im Schnitt nimmst du dir 7,1 s pro Zug, 47 deiner 162 Rapid-Fehler kamen nach weniger als 5 Sekunden.",
    "evidence": [
     {
-     "value": "5:39",
+     "value": "5:23",
      "label": "Restzeit von 10:00 am Partieende"
     },
     {
-     "value": "27/49",
+     "value": "27/51",
      "label": "Rapid-Niederlagen/-Remis mit über halber Zeit übrig"
     },
     {
-     "value": "6,9 s",
+     "value": "7,1 s",
      "label": "Bedenkzeit pro Zug"
     }
    ],
@@ -109,20 +109,20 @@
   },
   {
    "key": "opening",
-   "cost": 5.99,
+   "cost": 3.0,
    "title": "Mit Schwarz gegen 1.d4: kein Plan aus der Eröffnung",
-   "why": "Nach 1.d4 d5 holst du nur 37 % der Punkte (15 Partien), gegen 1.e4 c6 dagegen 65 %. Queens Pawn Opening: nach 10 Zügen im Schnitt −0,9 Bauern, 30 % der Punkte.",
+   "why": "Nach 1.d4 c6 holst du nur 40 % der Punkte (5 Partien), gegen 1.c4 c6 dagegen 100 %. Queens Pawn Opening: nach 10 Zügen im Schnitt −0,5 Bauern, 45 % der Punkte.",
    "evidence": [
     {
-     "value": "37 %",
-     "label": "Punkte nach 1.d4 d5 (15 Partien)"
+     "value": "40 %",
+     "label": "Punkte nach 1.d4 c6 (5 Partien)"
     },
     {
-     "value": "65 %",
-     "label": "zum Vergleich nach 1.e4 c6"
+     "value": "100 %",
+     "label": "zum Vergleich nach 1.c4 c6"
     },
     {
-     "value": "−0,9",
+     "value": "−0,5",
      "label": "nach Zug 10 in Queens Pawn Opening"
     }
    ],
@@ -138,31 +138,31 @@
   },
   {
    "key": "missed_tactics",
-   "cost": 1.03,
+   "cost": 0.84,
    "title": "Eigene Taktiken nicht gesehen",
-   "why": "In 40 Partien hattest du einen klar gewinnenden oder stark verbessernden Zug, hast ihn aber nicht gespielt. Am häufigsten: Materialgewinn durch Abtausch/Überlastung (16×).",
+   "why": "In 34 Partien hattest du einen klar gewinnenden oder stark verbessernden Zug, hast ihn aber nicht gespielt. Am häufigsten: Hängende Figur schlagen (15×).",
    "evidence": [
     {
-     "value": "51",
+     "value": "42",
      "label": "verpasste Chancen"
     },
     {
-     "value": "40/149",
+     "value": "34/150",
      "label": "Partien betroffen"
     },
     {
-     "value": "Materialgewinn durch Abtausch/Überlastung",
+     "value": "Hängende Figur schlagen",
      "label": "häufigstes Motiv"
     }
    ],
-   "fix": "Nach jedem gegnerischen Zug kurz nach Schachgeboten, Schlagzügen und Drohungen suchen (in dieser Reihenfolge). Gezielte Puzzle-Themen: Überlastung, Hängende Figuren, Gabeln.",
+   "fix": "Nach jedem gegnerischen Zug kurz nach Schachgeboten, Schlagzügen und Drohungen suchen (in dieser Reihenfolge). Gezielte Puzzle-Themen: Hängende Figuren, Überlastung, Gabeln.",
    "example": {
-    "fen": "2r3k1/p6p/4rp2/5N2/3P1nPB/P2p3P/1P1Kb2R/2R5 b - - 7 32",
-    "played_uci": "e6c6",
-    "best_uci": "c8c1",
-    "game_url": "https://www.chess.com/game/live/186641581036",
+    "fen": "8/p1Q1bpkp/4p1p1/3pP3/3P2P1/2r2P2/4K3/8 b - - 4 31",
+    "played_uci": "e7g5",
+    "best_uci": "c3c7",
+    "game_url": "https://www.chess.com/game/live/189042757642",
     "color": "black",
-    "caption": "Zug 32: gespielt Rec6 (rot), besser Rxc1 (grün)."
+    "caption": "Zug 31: gespielt Bg5 (rot), besser Rxc7 (grün)."
    }
   }
  ],
@@ -189,17 +189,17 @@
   },
   {
    "day": "Dienstag",
-   "focus": "Taktik: Überlastung",
+   "focus": "Taktik: Hängende Figuren",
    "tasks": [
     {
-     "text": "Puzzles „Überlastung“",
+     "text": "Puzzles „Hängende Figuren“",
      "min": 25,
-     "link": "https://lichess.org/training/overloading"
+     "link": "https://lichess.org/training/hangingPiece"
     },
     {
-     "text": "Puzzles „Hängende Figuren“",
+     "text": "Puzzles „Überlastung“",
      "min": 15,
-     "link": "https://lichess.org/training/hangingPiece"
+     "link": "https://lichess.org/training/overloading"
     },
     {
      "text": "Übungsstellungen „Taktik finden“ unten",
@@ -298,33 +298,6 @@
  ],
  "positions": [
   {
-   "fen": "2r3k1/p6p/4rp2/5N2/3P1nPB/P2p3P/1P1Kb2R/2R5 b - - 7 32",
-   "played": "Rec6",
-   "played_uci": "e6c6",
-   "best": "Rxc1",
-   "best_uci": "c8c1",
-   "pv": [
-    "Rxc1",
-    "Kxc1",
-    "Rc6+",
-    "Kb1",
-    "d2",
-    "Ne3"
-   ],
-   "game_url": "https://www.chess.com/game/live/186641581036",
-   "date": "2026-11-06",
-   "time_class": "rapid",
-   "color": "black",
-   "opponent": "Victor-Kon",
-   "move_no": 32,
-   "phase": "middlegame",
-   "eval_before": 555,
-   "eval_after": -755,
-   "category": "Taktik finden",
-   "question": "Hier gibt es einen starken Zug. Finde ihn.",
-   "note": "Motiv: Materialgewinn durch Abtausch/Überlastung."
-  },
-  {
    "fen": "1R2n1k1/p4ppp/8/8/3ppq2/6PP/4QP1K/8 b - - 0 28",
    "played": "Qf3",
    "played_uci": "f4f3",
@@ -350,141 +323,6 @@
    "category": "Taktik finden",
    "question": "Hier gibt es einen starken Zug. Finde ihn.",
    "note": "Motiv: Hängende Figur schlagen."
-  },
-  {
-   "fen": "2rr2k1/R2nbppp/4p3/3pP3/2pB4/P5P1/5PBP/2R3K1 b - - 0 22",
-   "played": "Rc7",
-   "played_uci": "c8c7",
-   "best": "Bc5",
-   "best_uci": "e7c5",
-   "pv": [
-    "Bc5",
-    "Bxc5",
-    "Nxc5",
-    "Bf1",
-    "Nb3",
-    "Rc2"
-   ],
-   "game_url": "https://www.chess.com/game/live/189145749690",
-   "date": "2026-12-09",
-   "time_class": "bullet",
-   "color": "black",
-   "opponent": "hosseinmdi",
-   "move_no": 22,
-   "phase": "middlegame",
-   "eval_before": 619,
-   "eval_after": -648,
-   "category": "Taktik finden",
-   "question": "Hier gibt es einen starken Zug. Finde ihn.",
-   "note": "Motiv: Gabel / Doppelangriff."
-  },
-  {
-   "fen": "3r1rk1/1q2bppp/p2p1n2/1pp5/1P2P1bN/P2Q4/1B3PPP/RB2R1K1 w - - 0 21",
-   "played": "Nf5",
-   "played_uci": "h4f5",
-   "best": "Bxf6",
-   "best_uci": "b2f6",
-   "pv": [
-    "Bxf6",
-    "c4",
-    "Qc2",
-    "Rfe8",
-    "e5",
-    "g6"
-   ],
-   "game_url": "https://www.chess.com/game/live/186640980272",
-   "date": "2026-11-06",
-   "time_class": "rapid",
-   "color": "white",
-   "opponent": "ufresh",
-   "move_no": 21,
-   "phase": "middlegame",
-   "eval_before": 313,
-   "eval_after": -250,
-   "category": "Taktik finden",
-   "question": "Hier gibt es einen starken Zug. Finde ihn.",
-   "note": "Motiv: Fesselung."
-  },
-  {
-   "fen": "1k1r1bnr/ppp1p1pp/8/4qp1b/4N3/5P1B/PPPBQP1P/2KR3R w - - 2 13",
-   "played": "Ng3",
-   "played_uci": "e4g3",
-   "best": "Be3",
-   "best_uci": "d2e3",
-   "pv": [
-    "Be3",
-    "Kc8",
-    "Nc5",
-    "c6",
-    "Rxd8+",
-    "Kxd8"
-   ],
-   "game_url": "https://www.chess.com/game/live/186766963770",
-   "date": "2026-11-08",
-   "time_class": "rapid",
-   "color": "white",
-   "opponent": "Mahdi09260",
-   "move_no": 13,
-   "phase": "middlegame",
-   "eval_before": 618,
-   "eval_after": -242,
-   "category": "Taktik finden",
-   "question": "Hier gibt es einen starken Zug. Finde ihn.",
-   "note": "Motiv: Abzugsangriff."
-  },
-  {
-   "fen": "2Q5/8/8/8/8/3K4/7p/7k w - - 0 51",
-   "played": "Qg8",
-   "played_uci": "c8g8",
-   "best": "Ke2",
-   "best_uci": "d3e2",
-   "pv": [
-    "Ke2",
-    "Kg2",
-    "Qg4+",
-    "Kh1",
-    "Qf3+",
-    "Kg1"
-   ],
-   "game_url": "https://www.chess.com/game/live/189041714976",
-   "date": "2026-12-08",
-   "time_class": "bullet",
-   "color": "white",
-   "opponent": "GeboOnTop",
-   "move_no": 51,
-   "phase": "endgame",
-   "eval_before": 9996,
-   "eval_after": 0,
-   "category": "Taktik finden",
-   "question": "Hier gibt es einen starken Zug. Finde ihn.",
-   "note": "Motiv: Matt / Mattangriff."
-  },
-  {
-   "fen": "6k1/4bppp/1qn1p3/3pP3/p1pP4/Pr5P/RB1Q1PPK/3B4 b - - 1 25",
-   "played": "Rb5",
-   "played_uci": "b3b5",
-   "best": "Rd3",
-   "best_uci": "b3d3",
-   "pv": [
-    "Rd3",
-    "Qe1",
-    "Nxd4",
-    "Bxa4",
-    "Nb3",
-    "Bc3"
-   ],
-   "game_url": "https://www.chess.com/game/live/187311110186",
-   "date": "2026-11-16",
-   "time_class": "rapid",
-   "color": "black",
-   "opponent": "mushyyy6",
-   "move_no": 25,
-   "phase": "middlegame",
-   "eval_before": 514,
-   "eval_after": -70,
-   "category": "Taktik finden",
-   "question": "Hier gibt es einen starken Zug. Finde ihn.",
-   "note": "Motiv: Spieß."
   },
   {
    "fen": "1nkr3r/Qp2q3/p3p3/2ppPpNp/7P/PR4P1/1PP5/2K2R2 w - - 2 30",
@@ -514,50 +352,108 @@
    "note": "Motiv: Materialgewinn durch Abtausch/Überlastung."
   },
   {
-   "fen": "1r3r1k/2BQ2pp/p7/1p1b4/3q4/P1N5/1PP3PP/R6K w - - 0 23",
-   "played": "Bxb8",
-   "played_uci": "c7b8",
-   "best": "Qxd5",
-   "best_uci": "d7d5",
+   "fen": "2rr2k1/R2nbppp/4p3/3pP3/2pB4/P5P1/5PBP/2R3K1 b - - 0 22",
+   "played": "Rc7",
+   "played_uci": "c8c7",
+   "best": "Bc5",
+   "best_uci": "e7c5",
    "pv": [
-    "Qxd5",
-    "Qxd5"
+    "Bc5",
+    "Bxc5",
+    "Nxc5",
+    "Bf1",
+    "Nb3",
+    "Rc2"
    ],
-   "game_url": "https://www.chess.com/game/live/186141797172",
-   "date": "2026-10-29",
-   "time_class": "rapid",
-   "color": "white",
-   "opponent": "Raval_sahil7",
-   "move_no": 23,
+   "game_url": "https://www.chess.com/game/live/189145749690",
+   "date": "2026-12-09",
+   "time_class": "bullet",
+   "color": "black",
+   "opponent": "hosseinmdi",
+   "move_no": 22,
    "phase": "middlegame",
-   "eval_before": 430,
-   "eval_after": -782,
+   "eval_before": 619,
+   "eval_after": -648,
    "category": "Taktik finden",
    "question": "Hier gibt es einen starken Zug. Finde ihn.",
-   "note": "Motiv: Materialgewinn durch Abtausch/Überlastung."
+   "note": "Motiv: Gabel / Doppelangriff."
   },
   {
-   "fen": "2krr3/p1p1qpp1/2p5/1p2P2p/3PN3/4P2P/bPPQ2P1/2KR3R w - - 0 17",
-   "played": "b3",
-   "played_uci": "b2b3",
-   "best": "Qa5",
-   "best_uci": "d2a5",
+   "fen": "r2q1r2/pppb2k1/2n2n2/8/2B5/2b2N2/PPQ2PPP/R3R1K1 w - - 0 18",
+   "played": "bxc3",
+   "played_uci": "b2c3",
+   "best": "Qxc3",
+   "best_uci": "c2c3",
    "pv": [
-    "Qa5",
-    "Be6"
+    "Qxc3",
+    "Re8"
    ],
-   "game_url": "https://www.chess.com/game/live/186249713724",
-   "date": "2026-10-30",
+   "game_url": "https://www.chess.com/game/live/189259006174",
+   "date": "2026-12-10",
    "time_class": "rapid",
    "color": "white",
-   "opponent": "edz43",
-   "move_no": 17,
+   "opponent": "MagiedNizar",
+   "move_no": 18,
    "phase": "middlegame",
-   "eval_before": 704,
-   "eval_after": -9999,
-   "category": "Blunder-Check",
-   "question": "Du hast hier gepatzt. Welcher Zug ist sicher, und was hätte dein Zug zugelassen?",
-   "note": "Bestrafung: Qa3#."
+   "eval_before": 364,
+   "eval_after": 41,
+   "category": "Taktik finden",
+   "question": "Hier gibt es einen starken Zug. Finde ihn.",
+   "note": "Motiv: Fesselung."
+  },
+  {
+   "fen": "2Q5/8/8/8/8/3K4/7p/7k w - - 0 51",
+   "played": "Qg8",
+   "played_uci": "c8g8",
+   "best": "Ke2",
+   "best_uci": "d3e2",
+   "pv": [
+    "Ke2",
+    "Kg2",
+    "Qg4+",
+    "Kh1",
+    "Qf3+",
+    "Kg1"
+   ],
+   "game_url": "https://www.chess.com/game/live/189041714976",
+   "date": "2026-12-08",
+   "time_class": "bullet",
+   "color": "white",
+   "opponent": "GeboOnTop",
+   "move_no": 51,
+   "phase": "endgame",
+   "eval_before": 9996,
+   "eval_after": 0,
+   "category": "Taktik finden",
+   "question": "Hier gibt es einen starken Zug. Finde ihn.",
+   "note": "Motiv: Matt / Mattangriff."
+  },
+  {
+   "fen": "3q1r1k/2pb2R1/2p3pp/8/3BN3/8/P1r2PPP/3R2K1 w - - 1 27",
+   "played": "Rxd7+",
+   "played_uci": "g7d7",
+   "best": "Rxg6+",
+   "best_uci": "g7g6",
+   "pv": [
+    "Rxg6+",
+    "Kh7",
+    "Rg7+",
+    "Kh8",
+    "Ba1",
+    "Qb8"
+   ],
+   "game_url": "https://www.chess.com/game/live/189629168558",
+   "date": "2026-12-14",
+   "time_class": "rapid",
+   "color": "white",
+   "opponent": "Yecolopez",
+   "move_no": 27,
+   "phase": "middlegame",
+   "eval_before": 785,
+   "eval_after": 40,
+   "category": "Taktik finden",
+   "question": "Hier gibt es einen starken Zug. Finde ihn.",
+   "note": "Motiv: Abzugsangriff."
   },
   {
    "fen": "3r3k/p3b2p/8/3Q2q1/4p1B1/2N2pPK/PPP2P2/R4R2 b - - 0 28",
@@ -582,36 +478,63 @@
    "phase": "middlegame",
    "eval_before": 849,
    "eval_after": -836,
-   "category": "Blunder-Check",
-   "question": "Du hast hier gepatzt. Welcher Zug ist sicher, und was hätte dein Zug zugelassen?",
-   "note": "Bestrafung: Nxd5 Rxd5 Rae1 Rd6."
+   "category": "Taktik finden",
+   "question": "Hier gibt es einen starken Zug. Finde ihn.",
+   "note": "Motiv: Hängende Figur schlagen."
   },
   {
-   "fen": "r1bq1k1r/5Bp1/pbpp4/1p2P1N1/3n4/2N3p1/PP3PP1/R1BQR1K1 w - - 0 17",
-   "played": "exd6",
-   "played_uci": "e5d6",
-   "best": "Nce4",
-   "best_uci": "c3e4",
+   "fen": "r2q1k1r/2p2Bpp/p2p4/1pb5/3nP1b1/5N2/PP1N1P2/R1BQ1RK1 w - - 1 15",
+   "played": "Bb3",
+   "played_uci": "f7b3",
+   "best": "Nxd4",
+   "best_uci": "f3d4",
    "pv": [
-    "Nce4",
-    "gxf2+",
-    "Nxf2",
-    "Ra7",
-    "e6",
-    "Qf6"
+    "Nxd4",
+    "Bxd1",
+    "Ne6+",
+    "Kxf7",
+    "Nxd8+",
+    "Raxd8"
    ],
-   "game_url": "https://www.chess.com/game/live/186248940180",
-   "date": "2026-10-30",
+   "game_url": "https://www.chess.com/game/live/189334566468",
+   "date": "2026-12-11",
    "time_class": "rapid",
    "color": "white",
-   "opponent": "JLC889",
-   "move_no": 17,
+   "opponent": "escriche2",
+   "move_no": 15,
    "phase": "middlegame",
-   "eval_before": 604,
-   "eval_after": -871,
-   "category": "Blunder-Check",
-   "question": "Du hast hier gepatzt. Welcher Zug ist sicher, und was hätte dein Zug zugelassen?",
-   "note": "Bestrafung: gxf2+ Kxf2 Qf6+ Ke3."
+   "eval_before": 255,
+   "eval_after": -423,
+   "category": "Taktik finden",
+   "question": "Hier gibt es einen starken Zug. Finde ihn.",
+   "note": "Motiv: Materialgewinn durch Abtausch/Überlastung."
+  },
+  {
+   "fen": "8/p1Q1bpkp/4p1p1/3pP3/3P2P1/2r2P2/4K3/8 b - - 4 31",
+   "played": "Bg5",
+   "played_uci": "e7g5",
+   "best": "Rxc7",
+   "best_uci": "c3c7",
+   "pv": [
+    "Rxc7",
+    "f4",
+    "a5",
+    "g5",
+    "a4",
+    "Kf2"
+   ],
+   "game_url": "https://www.chess.com/game/live/189042757642",
+   "date": "2026-12-08",
+   "time_class": "bullet",
+   "color": "black",
+   "opponent": "selebee",
+   "move_no": 31,
+   "phase": "endgame",
+   "eval_before": 1048,
+   "eval_after": -569,
+   "category": "Taktik finden",
+   "question": "Hier gibt es einen starken Zug. Finde ihn.",
+   "note": "Motiv: Hängende Figur schlagen."
   },
   {
    "fen": "r2qk2r/pp3ppp/2nbp3/3B3b/5P2/6QP/PP1P2P1/RNB1K1NR b KQkq - 0 11",
@@ -641,6 +564,33 @@
    "note": "Bestrafung: Bxc6+ bxc6 Qxf4 O-O."
   },
   {
+   "fen": "Q4b1r/2pnkpp1/p2p4/4p3/7q/2P5/PP1P1PPN/RNB2RK1 w - - 1 15",
+   "played": "d4",
+   "played_uci": "d2d4",
+   "best": "Re1",
+   "best_uci": "f1e1",
+   "pv": [
+    "Re1",
+    "Qxh2+",
+    "Kf1",
+    "Nc5",
+    "Qf3",
+    "e4"
+   ],
+   "game_url": "https://www.chess.com/game/live/189636081650",
+   "date": "2026-12-14",
+   "time_class": "rapid",
+   "color": "white",
+   "opponent": "Kumanik",
+   "move_no": 15,
+   "phase": "middlegame",
+   "eval_before": 424,
+   "eval_after": -9999,
+   "category": "Blunder-Check",
+   "question": "Du hast hier gepatzt. Welcher Zug ist sicher, und was hätte dein Zug zugelassen?",
+   "note": "Bestrafung: Qxh2#."
+  },
+  {
    "fen": "4r1k1/3R3p/2n3pB/pp6/2p5/P4N2/1bB2PPP/6K1 w - - 2 26",
    "played": "Rg7+",
    "played_uci": "d7g7",
@@ -666,6 +616,56 @@
    "category": "Blunder-Check",
    "question": "Du hast hier gepatzt. Welcher Zug ist sicher, und was hätte dein Zug zugelassen?",
    "note": "Bestrafung: Bxg7 Bxg7 Kxg7 Kf1."
+  },
+  {
+   "fen": "r3r1k1/1q3ppp/1p3n2/pPb1N1Q1/P4B2/7P/5PP1/1R2R1K1 b - - 8 25",
+   "played": "Rxe5",
+   "played_uci": "e8e5",
+   "best": "Ne4",
+   "best_uci": "f6e4",
+   "pv": [
+    "Ne4",
+    "Qf5",
+    "Bxf2+",
+    "Kh2",
+    "Bxe1",
+    "Rxe1"
+   ],
+   "game_url": "https://www.chess.com/game/live/189315999960",
+   "date": "2026-12-11",
+   "time_class": "rapid",
+   "color": "black",
+   "opponent": "happy_introvert",
+   "move_no": 25,
+   "phase": "middlegame",
+   "eval_before": 478,
+   "eval_after": -551,
+   "category": "Blunder-Check",
+   "question": "Du hast hier gepatzt. Welcher Zug ist sicher, und was hätte dein Zug zugelassen?",
+   "note": "Bestrafung: Bxe5 Qe7 Bd4 Qxe1+."
+  },
+  {
+   "fen": "r4rk1/5p2/1bp3b1/pp1qB1p1/3PR3/3Q4/PPB2PPP/R5K1 w - - 0 23",
+   "played": "Rh4",
+   "played_uci": "e4h4",
+   "best": "Qh3",
+   "best_uci": "d3h3",
+   "pv": [
+    "Qh3",
+    "f6"
+   ],
+   "game_url": "https://www.chess.com/game/live/188954402336",
+   "date": "2026-12-07",
+   "time_class": "rapid",
+   "color": "white",
+   "opponent": "Iamnoob786",
+   "move_no": 23,
+   "phase": "middlegame",
+   "eval_before": 370,
+   "eval_after": -569,
+   "category": "Blunder-Check",
+   "question": "Du hast hier gepatzt. Welcher Zug ist sicher, und was hätte dein Zug zugelassen?",
+   "note": "Bestrafung: Qxe5 Qc3 Qf6 Rg4."
   },
   {
    "fen": "8/6p1/R2b1pk1/7p/1p5P/4B1NK/P4PP1/3r4 w - - 0 37",
@@ -695,82 +695,82 @@
    "note": ""
   },
   {
-   "fen": "8/p1Q1bpkp/4p1p1/3pP3/3P2P1/2r2P2/4K3/8 b - - 4 31",
-   "played": "Bg5",
-   "played_uci": "e7g5",
-   "best": "Rxc7",
-   "best_uci": "c3c7",
+   "fen": "2r3k1/p5pp/4p3/6P1/2rp3P/3K4/1P2P1B1/7R b - - 1 27",
+   "played": "e5",
+   "played_uci": "e6e5",
+   "best": "Rb4",
+   "best_uci": "c4b4",
    "pv": [
-    "Rxc7",
-    "f4",
-    "a5",
-    "g5",
-    "a4",
-    "Kf2"
+    "Rb4",
+    "Be4",
+    "Rxb2",
+    "h5",
+    "Rb3+",
+    "Kd2"
    ],
-   "game_url": "https://www.chess.com/game/live/189042757642",
+   "game_url": "https://www.chess.com/game/live/189627390668",
+   "date": "2026-12-14",
+   "time_class": "rapid",
+   "color": "black",
+   "opponent": "Abdull-035",
+   "move_no": 27,
+   "phase": "endgame",
+   "eval_before": 523,
+   "eval_after": -653,
+   "category": "Endspiel",
+   "question": "Endspiel: Finde den Plan, der die Stellung hält oder gewinnt.",
+   "note": ""
+  },
+  {
+   "fen": "5k2/6p1/7p/8/1n6/RP3rP1/6KP/8 b - - 1 37",
+   "played": "Nc2",
+   "played_uci": "b4c2",
+   "best": "Rc3",
+   "best_uci": "f3c3",
+   "pv": [
+    "Rc3",
+    "Ra8+",
+    "Kf7",
+    "Rb8",
+    "Nd5",
+    "Rb5"
+   ],
+   "game_url": "https://www.chess.com/game/live/189312734334",
+   "date": "2026-12-11",
+   "time_class": "rapid",
+   "color": "black",
+   "opponent": "maxoapkhazava",
+   "move_no": 37,
+   "phase": "endgame",
+   "eval_before": 542,
+   "eval_after": -502,
+   "category": "Endspiel",
+   "question": "Endspiel: Finde den Plan, der die Stellung hält oder gewinnt.",
+   "note": ""
+  },
+  {
+   "fen": "4r1k1/pp3ppp/8/3p4/3Pn3/2P3PP/PB2rP1R/1Q3K2 b - - 2 26",
+   "played": "Nxg3+",
+   "played_uci": "e4g3",
+   "best": "Nd2+",
+   "best_uci": "e4d2",
+   "pv": [
+    "Nd2+",
+    "Kg2",
+    "Nxb1",
+    "h4",
+    "Rxb2",
+    "Rh1"
+   ],
+   "game_url": "https://www.chess.com/game/live/189025168540",
    "date": "2026-12-08",
-   "time_class": "bullet",
-   "color": "black",
-   "opponent": "selebee",
-   "move_no": 31,
-   "phase": "endgame",
-   "eval_before": 1048,
-   "eval_after": -569,
-   "category": "Endspiel",
-   "question": "Endspiel: Finde den Plan, der die Stellung hält oder gewinnt.",
-   "note": ""
-  },
-  {
-   "fen": "Q1R2rk1/5ppp/p3p3/3p4/3q4/K6P/PP6/8 b - - 5 29",
-   "played": "Qd3+",
-   "played_uci": "d4d3",
-   "best": "Qc5+",
-   "best_uci": "d4c5",
-   "pv": [
-    "Qc5+",
-    "Rxc5",
-    "Rxa8",
-    "Kb4",
-    "f5",
-    "Rc6"
-   ],
-   "game_url": "https://www.chess.com/game/live/186359368796",
-   "date": "2026-11-01",
    "time_class": "rapid",
    "color": "black",
-   "opponent": "tengkutaylor93",
-   "move_no": 29,
+   "opponent": "Anabuase",
+   "move_no": 26,
    "phase": "endgame",
-   "eval_before": 622,
-   "eval_after": -534,
-   "category": "Endspiel",
-   "question": "Endspiel: Finde den Plan, der die Stellung hält oder gewinnt.",
-   "note": ""
-  },
-  {
-   "fen": "7r/1pk3p1/4b3/2p1P1PP/1n1R2P1/2N5/1P6/2K3B1 w - - 0 35",
-   "played": "Rf4",
-   "played_uci": "d4f4",
-   "best": "Rd6",
-   "best_uci": "d4d6",
-   "pv": [
-    "Rd6",
-    "Bxg4",
-    "Bxc5",
-    "Nc6",
-    "h6",
-    "gxh6"
-   ],
-   "game_url": "https://www.chess.com/game/live/186124092938",
-   "date": "2026-10-28",
-   "time_class": "rapid",
-   "color": "white",
-   "opponent": "EBONYFIRE219",
-   "move_no": 35,
-   "phase": "endgame",
-   "eval_before": 477,
-   "eval_after": -553,
+   "eval_before": 828,
+   "eval_after": -318,
    "category": "Endspiel",
    "question": "Endspiel: Finde den Plan, der die Stellung hält oder gewinnt.",
    "note": ""
@@ -779,10 +779,10 @@
  "phase_heading": "Die meisten Patzer passieren im Mittelspiel",
  "motif_heading": "Welche Taktik dir entgeht",
  "time_heading": "Zeit",
- "time_text": "Echte Zeitnot ist selten (141 von 5426 Zügen), dort patzt du aber fast doppelt so oft. Das größere Problem ist das Gegenteil: In Rapid bleiben im Schnitt 5:39 Minuten ungenutzt. Bullet und Rapid spielst du gleich genau, Rapid ist bei dir also eher Blitz mit Puffer.",
+ "time_text": "Echte Zeitnot ist selten (221 von 5610 Zügen), dort patzt du aber fast doppelt so oft. Das größere Problem ist das Gegenteil: In Rapid bleiben im Schnitt 5:23 Minuten ungenutzt. Bullet und Rapid spielst du gleich genau, Rapid ist bei dir also eher Blitz mit Puffer.",
  "opening_heading": "Eröffnungen",
  "endgame_heading": "Endspiel und Verwertung",
- "endgame_text": "Deine Endspieltechnik selbst ist ordentlich (92,1 % Genauigkeit, 2,5 Patzer pro 100 Züge). Verschenkt wird meist früher: 33 Partien mit klarer Gewinnstellung endeten ohne Sieg. Umgekehrt hast du 29 Partien aus klar verlorener Stellung noch gewonnen, auf deinem Niveau kippen Partien oft mehrmals.",
- "rating_caption": "Chess.com-Wertung nach jeder Partie: Rapid 1693 → 1790 (+97), Bullet 1042 → 1095 (+53).",
- "method": "Partien über die öffentliche Chess.com-API geladen, jede Stellung mit Stockfish 19 (150.000 Knoten, etwa Tiefe 16 bis 18) bewertet und mit den Skripten aus dem Paket chesscoach ausgewertet. Stand: 10.12.2026."
+ "endgame_text": "Deine Endspieltechnik selbst ist ordentlich (92,4 % Genauigkeit, 1,9 Patzer pro 100 Züge). Verschenkt wird meist früher: 28 Partien mit klarer Gewinnstellung endeten ohne Sieg. Umgekehrt hast du 26 Partien aus klar verlorener Stellung noch gewonnen, auf deinem Niveau kippen Partien oft mehrmals.",
+ "rating_caption": "Chess.com-Wertung nach jeder Partie: Rapid 1728 → 1783 (+55), Bullet 1042 → 1095 (+53).",
+ "method": "Partien über die öffentliche Chess.com-API geladen, jede Stellung mit Stockfish 19 (150.000 Knoten, etwa Tiefe 16 bis 18) bewertet und mit den Skripten aus dem Paket chesscoach ausgewertet. Stand: 14.12.2026."
 }
